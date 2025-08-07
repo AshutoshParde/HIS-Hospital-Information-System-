@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Healthcare Schemes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="scheme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Header and Navigation Bar */
+        header {
+            background-color: #2c3e50;
+            padding: 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo a {
+            font-size: 24px;
+            font-weight: bold;
+            color: #4CAF50;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .logo a:hover {
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #4CAF50;
+        }
+
+        .appointment-btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .appointment-btn:hover {
+            background-color: #45a049;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        /* Scheme List Styling */
+        main {
+            padding: 40px 10px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .scheme-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .scheme {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .scheme:hover {
+            transform: scale(1.05);
+        }
+
+        .scheme h2 {
+            color: #4CAF50;
+            margin: 10px 0;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .scheme p {
+            color: #555;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .scheme i {
+            font-size: 36px;
+            color: #4CAF50;
+        }
+
+        .info {
+            display: none;
+            color: #777;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* Description Styling */
+        .scheme.active .info {
+            display: block;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer a {
+            color: #4CAF50;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .scheme {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="#home">Medi-help</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dochomepage.html">Features</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html">Contact</a></li>
+                <li><a href="scheme.html">Scheme</a></li>
+            </ul>
+            <button class="appointment-btn">Find Nearest Hospital</button>
+        </nav> 
+    </header>
+    <h1 style="text-align: center;">Indian Healthcare Schemes</h1>
+      
+    <main>
+        <div class="scheme-list">
+            <!-- Scheme 1 -->
+            <div class="scheme" onclick="toggleInfo('mjp')">
+                <i class="fas fa-hospital"></i>
+                <h2>Mahatma Jyotiba Phule Jan Arogya Yojana</h2>
+                <p id="mjp" class="info">Click to learn more.</p>
+                <p id="desc_mjp" class="info-description">This scheme provides free health coverage to families living below the poverty line, covering hospitalization costs, treatment for various illnesses, and maternity benefits.</p>
+            </div>
+
+            <!-- Scheme 2 -->
+            <div class="scheme" onclick="toggleInfo('ab')">
+                <i class="fas fa-user-md"></i>
+                <h2>Ayushman Bharat PMJAY</h2>
+                <p id="ab" class="info">Click to learn more.</p>
+                <p id="desc_ab" class="info-description">This scheme aims to provide health insurance coverage to over 10 crore families, ensuring cashless treatment for serious illnesses across India.</p>
+            </div>
+
+            <!-- Scheme 3 -->
+            <div class="scheme" onclick="toggleInfo('nhm')">
+                <i class="fas fa-clinic-medical"></i>
+                <h2>National Health Mission</h2>
+                <p id="nhm" class="info">Click to learn more.</p>
+                <p id="desc_nhm" class="info-description">The NHM focuses on improving healthcare services in rural and underserved areas, offering both maternal and child health services as well as disease prevention programs.</p>
+            </div>
+
+            <!-- Scheme 4 -->
+            <div class="scheme" onclick="toggleInfo('jsy')">
+                <i class="fas fa-baby"></i>
+                <h2>Janani Suraksha Yojana</h2>
+                <p id="jsy" class="info">Click to learn more.</p>
+                <p id="desc_jsy" class="info-description">A maternity welfare program that provides financial assistance for safe deliveries in both rural and urban areas.</p>
+            </div>
+
+            <!-- Scheme 5 -->
+            <div class="scheme" onclick="toggleInfo('pmay')">
+                <i class="fas fa-medkit"></i>
+                <h2>Pradhan Mantri Arogya Yojana</h2>
+                <p id="pmay" class="info">Click to learn more.</p>
+                <p id="desc_pmay" class="info-description">This scheme provides health coverage for vulnerable populations and ensures treatment for life-threatening diseases.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+    
+        <p>
+            <a href="contact.html">Contact Us</a> | 
+            <a href="about.html">About</a> | 
+            <a href="privacy.html">Privacy Policy</a>
+        </p>
+    </footer>
+
+    <script>
+        // JavaScript to toggle info when clicking a scheme
+        function toggleInfo(id) {
+            const element = document.getElementById(id);
+            const parent = element.closest('.scheme');
+            parent.classList.toggle('active');
+
+            // Toggle visibility of scheme description
+            const description = document.getElementById('desc_' + id);
+            if (description.style.display === "none" || description.style.display === "") {
+                description.style.display = "block";
+            } else {
+                description.style.display = "none";
+            }
+        }
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

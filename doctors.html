@@ -1,0 +1,268 @@
+<html>
+ <head>
+  <title>
+   Hospitals
+  </title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="scheme.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: white;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .header .logo {
+            display: flex;
+            align-items: center;
+        }
+        .header .logo img {
+            height: 30px;
+        }
+        .header .search-bar {
+            display: flex;
+            align-items: center;
+            flex-grow: 1;
+            margin: 0 20px;
+        }
+        .header .search-bar input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+        .header .search-bar button {
+            background-color: #ff6600;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+        .header .icons {
+            display: flex;
+            align-items: center;
+        }
+        .header .icons i {
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        .header .profile img {
+            height: 30px;
+            border-radius: 50%;
+        }
+        .banner {
+            width: 100%;
+            height: 200px;
+            /* background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20220507/pngtree-hospital-building-for-healthcare-cartoon-background-vector-illustration-with-image_1319913.jpg); */
+            background-size: cover;
+            background-position: center;
+        }
+        .search-category {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background-color: white;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .search-category input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+        }
+        .categories {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .category {
+            width: 30%;
+            background-color: white;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            border: 1px solid #e0e0e0;
+        }
+        .category i {
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+
+        .specialty-card {
+            background-color: #FFF3CD;
+            border-radius: 8px;
+            text-align: center;
+            padding: 20px;
+            margin: 10px;
+        }
+        .specialty-card img {
+            width: 80px;
+            height: 80px;
+        }
+        .specialty-card p {
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: 500;
+            color: #333;
+        }
+  </style>
+ </head>
+ <body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#home">Medi-help</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html">Features</a></li>
+                <li><a href="index.html">About</a></li>
+                <li><a href="index.html">Contact</a></li>
+                <li><a href="scheme.html">Scheme</a></li>
+            </ul>
+            <button class="appointment-btn">Find Nearest Hospital</button>
+        </nav>
+    </header>
+  <div class="banner">
+  </div>
+  <div class="search-category">
+   <input placeholder="Search All Category" type="text"/>
+  </div>
+  <div class="categories">
+    <a href="2s.html">
+   <div class="category">
+    <i class="fas fa-hospital">
+    </i>
+    <span>
+     Hospitals
+    </span>
+   </div>
+    </a>
+  <a href="3.html">
+   <div class="category">
+    <i class="fas fa-child">
+    </i>
+    <span>
+     Children Hospitals
+    </span>
+   </div></a>
+   <div class="category">
+    <i class="fas fa-ear">
+    </i>
+    <span>
+     ENT Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-eye">
+    </i>
+    <span>
+     Eye Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-brain">
+    </i>
+    <span>
+     Mental Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-hospital-alt">
+    </i>
+    <span>
+     Multispeciality Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-clinic-medical">
+    </i>
+    <span>
+     Public Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-paw">
+    </i>
+    <span>
+     Veterinary Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-baby">
+    </i>
+    <span>
+     Maternity Hospitals
+    </span>
+   </div>
+   <div class="category">
+    <i class="fas fa-user-md">
+    </i>
+    <span>
+     Private Hospitals
+    </span>
+   </div>
+  </div>
+
+
+  <div class="container mt-5">
+    <h2 class="mb-4">
+     Top-searched specialties
+    </h2>
+    <div class="row">
+     <div class="col-md-2 specialty-card">
+      <img alt="Illustration of a hand holding a heart" height="80" src="https://storage.googleapis.com/a1aa/image/OabHpKmh2mo7CFOQEFLCK12fybWInQCwUrncaNl7c6zJurzJA.jpg" width="80"/>
+      <p>
+       Primary Care
+      </p>
+     </div>
+     <div class="col-md-2 specialty-card">
+      <img alt="Illustration of a dental tool and teeth" height="80" src="https://storage.googleapis.com/a1aa/image/fS1iQv7s1ftMWkmmeIVMpWRymRmMatXnUgdZZzrLGOKo4uOnA.jpg" width="80"/>
+      <p>
+       Dentist
+      </p>
+     </div>
+     <div class="col-md-2 specialty-card">
+      <img alt="Illustration of OB-GYN symbol" height="80" src="https://storage.googleapis.com/a1aa/image/BtuKikcjx0ZPI1xZst35DfKpU8Sh694ru3BD5qt6pECIurzJA.jpg" width="80"/>
+      <p>
+       OB-GYN
+      </p>
+     </div>
+     <div class="col-md-2 specialty-card">
+      <img alt="Illustration of a dermatology tool" height="80" src="https://storage.googleapis.com/a1aa/image/jqvII8eFatW1eEfPIzQRvYWS4A5dXOzfQmP649lJOjqdxddOB.jpg" width="80"/>
+      <p>
+       Dermatologist
+      </p>
+     </div>
+     <div class="col-md-2 specialty-card">
+      <img alt="Illustration of a tangled line representing psychiatry" height="80" src="https://storage.googleapis.com/a1aa/image/gOsGAoIpK0q1K5HKWeoNQ2r0HsPjCLntwC7i3TkEEfTWcXnTA.jpg" width="80"/>
+      <p>
+       Psychiatrist
+      </p>
+     </div>
+     <div class="col-md-2 specialty-card">
+      <img alt="Illustration of an eye with glasses" height="80" src="https://storage.googleapis.com/a1aa/image/csXdjpz0Hl6cIRDW8zEMjjsQ9ULmsmoO4QUkHDfu89EJurzJA.jpg" width="80"/>
+      <p>
+       Eye Doctor
+      </p>
+     </div>
+    </div>
+   </div>
+   
+ </body>
+</html>

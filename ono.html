@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardiologist Directory</title>
+    <style>
+        /* Body and general layout */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            padding-top: 60px; /* Added padding to avoid content under the fixed header */
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #343a40;
+            color: #fff;
+            padding: 10px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        header nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        .logo a {
+            color: #fff;
+            font-size: 24px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+        }
+        nav ul li {
+            margin: 0 10px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s ease-in-out;
+        }
+        nav ul li a:hover {
+            color: #5cb85c;
+        }
+        .button, .appointment-btn {
+            padding: 5px 15px;
+            background-color: #5cb85c;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .button:hover, .appointment-btn:hover {
+            background-color: #4cae4c;
+        }
+        .appointment-btn {
+            margin-left: 20px;
+        }
+
+        /* Slideshow Styling */
+        .slideshow-container {
+            position: relative;
+            width: 100%;
+            height: 100vh; /* Fullscreen height */
+            margin: 0;
+            overflow: hidden;
+        }
+        .mySlides {
+            display: none;
+            width: 100%;
+            height: 100vh; /* Fullscreen height */
+            object-fit: cover; /* Ensure images cover the container */
+            position: relative;
+            animation: fade 1.5s ease-in-out;
+        }
+        .image-button {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 15px 30px;
+            background-color: rgba(255, 0, 0, 0.8);
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+        }
+        .image-button:hover {
+            background-color: rgba(255, 0, 0, 1);
+        }
+        @keyframes fade {
+            from { opacity: 0.4; }
+            to { opacity: 1; }
+        }
+
+        /* Profile Cards */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .profile-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            width: 260px;
+            text-align: center;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+        .profile-card:hover {
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            transform: translateY(-5px);
+        }
+        .profile-card h2 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .profile-card p {
+            color: #777;
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .profile-card .specialization {
+            color: #5cb85c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .profile-card .hospital {
+            font-weight: bold;
+            color: #5cb85c;
+        }
+        .profile-card .location {
+            font-style: italic;
+            color: #555;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .profile-card {
+                width: 45%;
+            }
+        }
+        @media (max-width: 480px) {
+            .profile-card {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#home">Medi-help</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dochomepage.html">Features</a></li>
+                <li><a href="specility.html">Back</a></li>
+            </ul>
+            <a href="https://www.google.com/maps/search/oncologist+near+me/@20.9688702,77.7638709,13z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">
+                <button class="appointment-btn">Oncologists Hospital</button>
+            </a>
+        </nav>
+    </header>
+
+    <p style="align-self: center; text-align:center;">Cardiologist</p>
+
+    <!-- Slideshow -->
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="blood.jpg" alt="Blood Donation Image 1">
+            <button class="image-button" onclick="scrollToSection('donate-now')">Donate Now</button>
+        </div>
+
+        
+    </div>
+
+    <!-- Cardiologist Profile Cards -->
+    <div class="container">
+        <div class="profile-card" data-name="Dr. Jayprakash Banker" data-specialization="Orthologist" data-hospital="Dr. Banker Orthopaedic Hospital" data-location="Shegaon Naka">
+            <h2>Dr. Jayprakash Banker</h2>
+            <p class="specialization">Orthologist</p>
+            <p class="hospital">Dr. Banker Orthopaedic Hospital</p>
+            <p class="location">Location: Shegaon Naka</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Deepak Jadhav" data-specialization="Oncologist" data-hospital="Jadhav Cancer Center" data-location="Ambika Nagar">
+            <h2>Dr. Deepak Jadhav</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Jadhav Cancer Center</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Aditya Kadam" data-specialization="Oncologist" data-hospital="Kadam Cancer Care" data-location="Ambika Nagar">
+            <h2>Dr. Aditya Kadam</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Kadam Cancer Care</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Shubham Patil" data-specialization="Oncologist" data-hospital="Patil Cancer Center" data-location="Gokul Nagar">
+            <h2>Dr. Shubham Patil</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Patil Cancer Center</p>
+            <p class="location">Location: Gokul Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Kunal Patil" data-specialization="Oncologist" data-hospital="Patil Cancer Care" data-location="Ambika Nagar">
+            <h2>Dr. Kunal Patil</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Patil Cancer Care</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Vikram Rane" data-specialization="Oncologist" data-hospital="Rane Cancer Care" data-location="Ambika Nagar">
+            <h2>Dr. Vikram Rane</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Rane Cancer Care</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Kunal Joshi" data-specialization="Oncologist" data-hospital="Joshi Cancer Care" data-location="Nawathe">
+            <h2>Dr. Kunal Joshi</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Joshi Cancer Care</p>
+            <p class="location">Location: Nawathe</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Snehal Rane" data-specialization="Oncologist" data-hospital="Rane Cancer Institute" data-location="Ambika Nagar">
+            <h2>Dr. Snehal Rane</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Rane Cancer Institute</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Rohan Bhosale" data-specialization="Oncologist" data-hospital="Bhosale Cancer Hospital" data-location="Ambika Nagar">
+            <h2>Dr. Rohan Bhosale</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Bhosale Cancer Hospital</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Ritesh Jadhav" data-specialization="Oncologist" data-hospital="Jadhav Cancer Center" data-location="Balaji Nagar">
+            <h2>Dr. Ritesh Jadhav</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Jadhav Cancer Center</p>
+            <p class="location">Location: Balaji Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Anand Bansal" data-specialization="Oncologist" data-hospital="Bansal Cancer Hospital" data-location="Dhanwantri Nagar">
+            <h2>Dr. Anand Bansal</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Bansal Cancer Hospital</p>
+            <p class="location">Location: Dhanwantri Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Rohan Mane" data-specialization="Oncologist" data-hospital="Mane Cancer Care" data-location="Ambika Nagar">
+            <h2>Dr. Rohan Mane</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Mane Cancer Care</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Aakash Bansal" data-specialization="Oncologist" data-hospital="Bansal Cancer Institute" data-location="Dhanwantri Nagar">
+            <h2>Dr. Aakash Bansal</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Bansal Cancer Institute</p>
+            <p class="location">Location: Dhanwantri Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Kavya Sharma" data-specialization="Oncologist" data-hospital="Sant Acut Maharaj Hospital" data-location="Malkheda Road">
+            <h2>Dr. Kavya Sharma</h2>
+            <p class="specialization">Oncologist</p>
+            <p class="hospital">Sant Acut Maharaj Hospital</p>
+            <p class="location">Location: Malkheda Road</p>
+        </div>
+        
+    </div>
+
+    <!-- JavaScript for Slideshow -->
+    <script>
+        let slideIndex = 0;
+
+        function showSlides() {
+            let slides = document.querySelectorAll(".mySlides");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  // Hide all slides
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+            slides[slideIndex - 1].style.display = "block";  // Show the current slide
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+
+        showSlides();  // Initialize the slideshow
+    </script>
+</body>
+</html>

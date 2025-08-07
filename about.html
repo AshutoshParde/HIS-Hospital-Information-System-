@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improved Footer with Icons</title>
+    <!-- Link to Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* General Page Styling */
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigation Bar Styling */
+        nav {
+            background-color: #1b1b1b;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        nav h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: normal;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #4CAF50;
+        }
+
+        /* Back Button */
+        .back-button {
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            background-color: transparent;
+            border: none;
+            color: white;
+            margin-left: auto;
+            padding: 5px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button i {
+            margin-right: 8px;
+        }
+
+        .back-button:hover {
+            background-color: #333;
+        }
+
+        /* Home Icon */
+        .home-button {
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            margin-left: auto;
+            cursor: pointer;
+        }
+
+        .home-button i {
+            margin-right: 8px;
+        }
+
+        .home-button:hover {
+            color: #4CAF50;
+        }
+
+        /* Video Styling */
+        video {
+            width: 640px;
+            border: 5px solid #000;
+            border-radius: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: #1b1b1b;
+            color: white;
+            padding: 40px 20px;
+            text-align: left;
+            position: relative;
+            margin-top: 50px;
+            border-top: 3px solid #4CAF50;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1 1 250px;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .footer-section h2, .footer-section h3 {
+            color: #4CAF50;
+            margin-bottom: 10px;
+            font-size: 1.4em;
+        }
+
+        .footer-section p {
+            line-height: 1.6;
+            font-size: 14px;
+            margin-bottom: 15px;
+            color: #ddd;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            color: #ddd;
+        }
+
+        /* Icon Styling for List */
+        .footer-section ul li i {
+            color: #4CAF50;
+            margin-right: 10px;
+        }
+
+        .footer-section i {
+            color: #4CAF50;
+            margin-right: 10px;
+        }
+
+        .footer-section a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* Social Media Icons Styling */
+        .social-icons {
+            margin-top: 20px;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .social-icons a {
+            color: #4CAF50;
+            font-size: 24px;
+            margin-right: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #fff;
+        }
+
+        .social-icons a i {
+            padding: 10px;
+            border-radius: 50%;
+            background-color: rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease;
+        }
+
+        .social-icons a:hover i {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+            }
+
+            .footer-section {
+                margin: 10px 0;
+            }
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        header ul li {
+            display: inline;
+        }
+
+        header .appointment-btn {
+            background-color: #ff5a5f;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        header .appointment-btn:hover {
+            background-color: #ff3a3f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="#home">Medi-help</a>
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="dochomepage.html"><i class="fas fa-arrow-left"></i> Back</a></li>
+        </ul>
+       
+    </header>
+    <!-- HTML: Embedding the video -->
+    <video id="myVideo" width="640" controls autoplay loop muted preload="auto">
+        <source src="medihelp.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <!-- About Us Section -->
+            <div class="footer-section">
+                <h2><i class="fas fa-users"></i> About Us</h2>
+                <p>
+                    Medi-help is committed to providing high-quality healthcare services to our community. 
+                    Our team works tirelessly to ensure that every patient receives the best care possible. 
+                    We believe in making healthcare accessible and efficient, especially during medical emergencies.
+                </p>
+            </div>
+
+            <!-- Our Mission Section -->
+            <div class="footer-section">
+                <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                <p>
+                    To enhance the health and well-being of individuals through compassionate care, 
+                    innovative solutions, and continuous improvement in our services. We aim to bridge the gap 
+                    between people and the healthcare services they need, ensuring timely access to medical help.
+                </p>
+            </div>
+
+            <!-- Our Team Section -->
+            <div class="footer-section">
+                <h3><i class="fas fa-hands-helping"></i> Our Team</h3>
+                <p>
+                    Our dedicated team consists of healthcare professionals, tech experts, and service providers 
+                    who are committed to making Medi-help a go-to platform for anyone seeking medical assistance.
+                    We work together to ensure real-time information and support for our users.
+                </p>
+            </div>
+
+            <!-- Services We Offer Section -->
+            <div class="footer-section">
+                <h3><i class="fas fa-concierge-bell"></i> Services We Offer</h3>
+                <ul>
+                    <li><i class="fas fa-ambulance"></i> Emergency Care Assistance</li>
+                    <li><i class="fas fa-book-medical"></i> Health Information & Resources</li>
+                    <li><i class="fas fa-stethoscope"></i> Specialized Medical Services</li>
+                    <li><i class="fas fa-user-md"></i> Top Doctors Directory</li>
+                    <li><i class="fas fa-hospital-alt"></i> Hospital and Clinic Finder</li>
+                </ul>
+            </div>
+
+            <!-- Contact Us Section -->
+            <div class="footer-section contact-info">
+                <h3><i class="fas fa-envelope"></i> Contact Us</h3>
+                <p>Email: <a href="mailto:medihelp@gmail.com">medihelp@gmail.com</a></p>
+                <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                <p>Address: Not an official address</p>
+            </div>
+        </div>
+
+        <!-- Social Media Section -->
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" title="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript: Interacting with the video
+        document.addEventListener('DOMContentLoaded', function () {
+            const video = document.getElementById('myVideo');
+
+            // Automatically play video after 2 seconds
+            setTimeout(() => {
+                video.play();
+            }, 2000);
+
+            // Pause or play the video when clicked
+            video.addEventListener('click', function () {
+                if (video.paused) {
+                    video.play();
+                } else {
+                    video.pause();
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

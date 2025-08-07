@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Doctors in Amravati</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Verdana', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        header ul li {
+            display: inline;
+        }
+
+        header .appointment-btn {
+            background-color: #ff5a5f;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        header .appointment-btn:hover {
+            background-color: #ff3a3f;
+        }
+
+        /* Fullscreen Slideshow */
+        .slideshow-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .mySlides {
+            display: none;
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .image-button {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 15px 30px;
+            background-color: rgba(255, 0, 0, 0.8);
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+        }
+
+        .image-button:hover {
+            background-color: rgba(255, 0, 0, 1);
+        }
+
+        .fade {
+            animation-name: fade;
+            animation-duration: 1.5s;
+        }
+
+        @keyframes fade {
+            from { opacity: 0.4; }
+            to { opacity: 1; }
+        }
+
+        /* Updated Doctor Profile Styles */
+        .profile-box {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 400px;
+            cursor: pointer;
+        }
+
+        .profile-box:hover {
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(145deg, #ff9a9e, #fad0c4);
+            color: #fff;
+        }
+
+        .profile-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-right: 15px;
+            object-fit: cover;
+        }
+
+        .profile-header h2 {
+            font-size: 1.8em;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        .profile-header p.specialty {
+            font-size: 1.2em;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .profile-details {
+            padding: 20px;
+            flex-grow: 1;
+            background-color: #f9f9f9;
+        }
+
+        .profile-details p {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .profile-contact {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #ff5a5f;
+        }
+
+        .contact-btn {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: #ff3a3f;
+        }
+
+        .contact-btn i {
+            font-size: 1.2em;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        footer h3 {
+            margin-bottom: 10px;
+        }
+
+        footer .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        footer .social-icons a {
+            color: white;
+            font-size: 2em;
+            transition: color 0.3s ease-in-out;
+        }
+
+        footer .social-icons a:hover {
+            color: #ff5a5f;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="logo">
+            <a href="#home">Medi-help</a>
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="dochomepage.html"><i class="fas fa-arrow-left"></i> Back</a></li>
+        </ul>
+        <a href="https://www.google.com/maps/search/near+blood+bank/@20.9911702,77.6926279,12z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNS4wIKXMDSoASAFQAw%3D%3D">
+            <button class="appointment-btn">BLOOD BANK</button>
+        </a>
+    </header>
+
+    <!-- Fullscreen Slideshow for Blood Donation -->
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="doc2.jpg" alt="Blood Donation Image 1">
+            <button class="image-button" onclick="scrollToSection('donate-now')">Visit Now</button>
+        </div>
+
+        <div class="mySlides fade">
+            <img src="doc2.jpg" alt="Blood Donation Image 2">
+            <button class="image-button" onclick="scrollToSection('join-us')">Join Us</button>
+        </div>
+
+        <div class="mySlides fade">
+            <img src="doc2.jpg" alt="Blood Donation Image 3">
+            <button class="image-button" onclick="scrollToSection('get-involved')">Get Involved</button>
+        </div>
+
+        <div class="mySlides fade">
+            <img src="doc2.jpg" alt="Blood Donation Image 4">
+            <button class="image-button" onclick="scrollToSection('learn-more')">Learn More</button>
+        </div>
+    </div>
+
+    <!-- Doctor Profiles Container -->
+    <div class="container">
+        <div class="profile-box">
+            <div class="profile-header">
+               
+                <h2>Dr. Jayprakash Banker</h2>
+                <p class="specialty">Orthologist</p>
+            </div>
+            <div class="profile-details">
+                <p><strong>Hospital:</strong> Dr. Banker Orthopaedic Hospital</p>
+                <p><strong>Location:</strong> Shegaon Naka, Amravati, Maharashtra</p>
+                <p><strong>Experience:</strong> 15+ years in Orthopaedics</p>
+                <p><strong>Education:</strong> MBBS, MS (Orthopaedics), Fellowship in Joint Replacement</p>
+            </div>
+            <div class="profile-contact">
+                <a href="tel:+917230038471" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+                <a href="mailto:jayprakash@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+
+        <div class="profile-box">
+            <div class="profile-header">
+                
+                <h2>Dr. Rajesh Sharma</h2>
+                <p class="specialty">Paediatrician</p>
+            </div>
+            <div class="profile-details">
+                <p><strong>Hospital:</strong> Sharma Maternity & Children Hospital</p>
+                <p><strong>Location:</strong> Nawathe Plot, Amravati, Maharashtra</p>
+                <p><strong>Experience:</strong> 10+ years in Paediatrics</p>
+                <p><strong>Education:</strong> MBBS, MD (Paediatrics)</p>
+            </div>
+            <div class="profile-contact">
+                <a href="tel:+917212535044" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+                <a href="mailto:rajesh@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+
+
+        <div class="profile-box">
+            <div class="profile-header">
+                
+                <h2>Dr. Anjali Deshmukh</h2>
+                <p class="specialty">Cardiologist</p>
+            </div>
+            <div class="profile-details">
+                <p><strong>Hospital:</strong> Heart Care Clinic</p>
+                <p><strong>Location:</strong> Lokmanya Nagar, Amravati, Maharashtra</p>
+                <p><strong>Experience:</strong> 12+ years in Cardiology</p>
+                <p><strong>Education:</strong> MBBS, MD (Cardiology), Fellowship in Interventional Cardiology</p>
+            </div>
+            <div class="profile-contact">
+                <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+                <a href="mailto:anjali@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+        <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Jayprakash Banker</h2>
+              <p class="specialty">Orthologist</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Dr. Banker Orthopaedic Hospital</p>
+              <p><strong>Location:</strong> Shegaon Naka, Amravati</p>
+              <p><strong>Experience:</strong> 15+ years</p>
+              <p><strong>Education:</strong> MBBS, MS (Orthopedic Surgery)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:banker@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Rajesh Sharma</h2>
+              <p class="specialty">Paediatrician</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Sharma Maternity & Children Hospital</p>
+              <p><strong>Location:</strong> Nawathe Plot, Amravati</p>
+              <p><strong>Experience:</strong> 12+ years</p>
+              <p><strong>Education:</strong> MBBS, MD (Pediatrics)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:sharma@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Baburao Idlye</h2>
+              <p class="specialty">Physician</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Rajkamal</p>
+              <p><strong>Location:</strong> Amravati</p>
+              <p><strong>Experience:</strong> 20+ years</p>
+              <p><strong>Education:</strong> MBBS, MD (General Medicine)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:idlye@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Harish Bhante</h2>
+              <p class="specialty">Physician</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Rajkamal Square</p>
+              <p><strong>Location:</strong> Amravati</p>
+              <p><strong>Experience:</strong> 18+ years</p>
+              <p><strong>Education:</strong> MBBS, MD (General Medicine)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:bhante@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Mustafa Sabir</h2>
+              <p class="specialty">Physician</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Burhani Hospital</p>
+              <p><strong>Location:</strong> Amba Peth, Amravati</p>
+              <p><strong>Experience:</strong> 25+ years</p>
+              <p><strong>Education:</strong> MBBS, MD (General Medicine)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:sabir@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Saroj Barade</h2>
+              <p class="specialty">Gynaecologist</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Dr. Barade Hospital</p>
+              <p><strong>Location:</strong> Irwin Chowk, Amravati</p>
+              <p><strong>Experience:</strong> 15+ years</p>
+              <p><strong>Education:</strong> MBBS, MS (Obstetrics & Gynaecology)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:barade@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Rajendra Nistane</h2>
+              <p class="specialty">Paediatrician</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Chiranjivi Hospital</p>
+              <p><strong>Location:</strong> Irwin Chowk, Amravati</p>
+              <p><strong>Experience:</strong> 12+ years</p>
+              <p><strong>Education:</strong> MBBS, MD (Pediatrics)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:nistane@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Ameet Bhasme</h2>
+              <p class="specialty">Homeopath</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Ashant Hospital</p>
+              <p><strong>Location:</strong> Pawan Nagar, Amravati</p>
+              <p><strong>Experience:</strong> 10+ years</p>
+              <p><strong>Education:</strong> BHMS</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:bhasme@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Rupali Bhasme</h2>
+              <p class="specialty">Gynaecologist</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Ashant Hospital</p>
+              <p><strong>Location:</strong> Pawan Nagar, Amravati</p>
+              <p><strong>Experience:</strong> 15+ years</p>
+              <p><strong>Education:</strong> MBBS, MS (Obstetrics & Gynaecology)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:bhasme@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+          <div class="profile-box">
+            <div class="profile-header">
+              <h2>Dr. Sikandar Advani</h2>
+              <p class="specialty">Neurosurgeon</p>
+            </div>
+            <div class="profile-details">
+              <p><strong>Hospital:</strong> Radiant Super Specialty Hospital</p>
+              <p><strong>Location:</strong> Rukhmini Nagar, Amravati</p>
+              <p><strong>Experience:</strong> 20+ years</p>
+              <p><strong>Education:</strong> MBBS, MS (Neurosurgery)</p>
+            </div>
+            <div class="profile-contact">
+              <a href="tel:+919423727002" class="contact-btn"><i class="fas fa-phone-alt"></i> Call</a>
+              <a href="mailto:advani@example.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+          </div>
+          
+        
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+
+        function showSlides() {
+            let slides = document.querySelectorAll(".mySlides");
+            slides.forEach(slide => slide.style.display = "none");
+
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1; }
+
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 2000); // Change slide every 2 seconds
+        }
+
+        showSlides();
+    </script>
+</body>
+</html>

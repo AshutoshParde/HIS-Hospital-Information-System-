@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Information System</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            overflow-x: hidden;
+            overflow-y: auto;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Container for the slider */
+        .container {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: start;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            white-space: nowrap;
+            animation: slide 40s linear infinite;
+            cursor: pointer; /* Add a pointer cursor for interactivity */
+            width: calc(200px * 7 + 60px); /* Adjust this to the number of boxes + margin */
+        }
+
+        /* Individual box style */
+        .box {
+            width: 200px;
+            padding: 20px;
+            background-color: #f1f1f1;
+            text-align: center;
+            border-radius: 10px;
+            margin: 10px;
+            display: inline-block;
+            transition: 200s ease;
+        }
+
+        .box:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .box .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .box h2 {
+            font-size: 18px;
+            color: #333;
+        }
+
+        /* Keyframes for sliding animation */
+        @keyframes slide {
+            0% {
+                transform: translateX(0);
+            }
+            25% {
+                transform: translateX(-100%);
+            }
+            50% {
+                transform: translateX(-200%);
+            }
+            75% {
+                transform: translateX(-300%);
+            }
+            100% {
+                transform: translateX(-400%);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Content Section -->
+    <main>
+        <!-- Sliding Box Container -->
+        <div class="container">
+            <a href="area.html">
+                <div class="box">
+                    <div class="icon">🌆</div>
+                    <h2>Area</h2>
+                </div>
+            </a>
+            <a href="blood-bank.html">
+                <div class="box">
+                    <div class="icon">🩸</div>
+                    <h2>Blood Bank</h2>
+                </div>
+            </a>
+            <a href="specialties.html">
+                <div class="box">
+                    <div class="icon">🏥</div>
+                    <h2>Specialties</h2>
+                </div>
+            </a>
+            <a href="visit.html">
+                <div class="box">
+                    <div class="icon">🌟</div>
+                    <h2>Top Visited Hospitals</h2>
+                </div>
+            </a>
+            <a href="reviews.html">
+                <div class="box">
+                    <div class="icon">💬</div>
+                    <h2>Top Reviews</h2>
+                </div>
+            </a>
+            <a href="search.html">
+                <div class="box">
+                    <div class="icon">🔍</div>
+                    <h2>Search By Data</h2>
+                </div>
+            </a>
+            <a href="doctors.html">
+                <div class="box">
+                    <div class="icon">👨‍⚕️</div>
+                    <h2>Top Doctors</h2>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <script>
+        // Get the container element
+        const container = document.querySelector('.container');
+
+        // Function to stop the sliding animation
+        function stopSliding() {
+            container.style.animationPlayState = 'paused';
+        }
+
+        // Function to resume the sliding animation
+        function startSliding() {
+            container.style.animationPlayState = 'running';
+        }
+
+        // Add a click event listener to toggle between pause and play
+        container.addEventListener('click', () => {
+            const isPaused = container.style.animationPlayState === 'paused';
+            if (isPaused) {
+                startSliding();
+            } else {
+                stopSliding();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Specialties</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Body Style */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: url('image.png') no-repeat center center fixed;
+            background-size: cover;
+         
+        }
+        .appointment-btn {
+            background-color: #27ae60;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .appointment-btn:hover {
+            background-color: #2ecc71;
+        }
+
+        /* Main Content Style */
+        main {
+            padding: 100px 20px 20px; /* Adding padding to prevent overlap with fixed navbar */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .specialties-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .specialty-box {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            width: 30%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .specialty-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .specialty-box h2 {
+            margin-top: 0;
+            color: #2980b9;
+        }
+
+        .specialty-link {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #27ae60;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .specialty-link:hover {
+            color: #2ecc71;
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .specialty-box {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .specialty-box {
+                width: 100%;
+            }
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        footer h2, footer h3 {
+            margin-top: 15px;
+            color: #ecf0f1;
+        }
+
+        footer p {
+            line-height: 1.6;
+        }
+
+        footer ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        footer ul li {
+            padding: 5px 0;
+        }
+
+        footer a {
+            color: #27ae60;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#home">Medi-help</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dochomepage.html">Features</a></li>
+                <li><a href="about.html">About</a></li>
+                
+            </ul>
+            <a href="https://www.google.com/maps/search/nearest+hospital+to+me">
+                <button class="appointment-btn">Nearest Hospital</button>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <div class="container">
+            <h1>Doctor Specialties</h1>
+
+         <a style="text-decoration: none;" href="cardio.html">  <div class="specialties-container">
+                <div class="specialty-box">
+                    <h2>Cardiology</h2>
+                    <p>Cardiologists specialize in diagnosing and treating heart conditions, including heart attacks, arrhythmias, and other cardiovascular diseases.</p>
+                    <a href="cardiology-doctors.html" class="specialty-link">Find Cardiologists</a>
+                </div>
+                </a> 
+
+              <a style="text-decoration: none;" href="ortho.html">  <div class="specialty-box">
+                    <h2>Orthopedics</h2>
+                    <p>Orthopedic doctors treat bone, joint, ligament, and tendon issues. They also deal with fractures, arthritis, and sports injuries.</p>
+                    <a href="orthopedic-doctors.html" class="specialty-link">Find Orthopedic Specialists</a>
+                </div></a>
+
+            <a  style="text-decoration: none;" href="pedi.html">    <div class="specialty-box">
+                    <h2>Pediatrics</h2>
+                    <p>Pediatricians specialize in the medical care of infants, children, and adolescents. They address common childhood illnesses, vaccinations, and developmental concerns.</p>
+                    <a href="pediatric-doctors.html" class="specialty-link">Find Pediatricians</a>
+                </div></a>
+
+              <a  style="text-decoration: none;" href="physiacn.htm">  <div class="specialty-box">
+                    <h2>Physician                    </h2>
+                    <p>A physician, or medical doctor, is a licensed health care professional who has a medical degree and is trained to diagnose, treat, and manage diseases, injuries, and other conditions. Physicians work to promote, maintain, and restore health..</p>
+                    <a href="dermatology-doctors.html" class="specialty-link">Find Dermatologists</a>
+                </div></a>
+
+             <a  style="text-decoration: none;" href="gyno.html">  <div class="specialty-box">
+                    <h2>Gynecology</h2>
+                    <p>Gynecologists focus on female reproductive health, including menstruation, fertility, childbirth, and menopause.</p>
+                    <a href="gynecology-doctors.html" class="specialty-link">Find Gynecologists</a>
+                </div>
+            </a> 
+        <a style="text-decoration: none;" href="neuro.html">       <div class="specialty-box">
+                    <h2>Neurology</h2>
+                    <p>Neurologists specialize in diseases and disorders of the brain and nervous system, including epilepsy, stroke, and neurodegenerative conditions.</p>
+                    <a href="neurology-doctors.html" class="specialty-link">Find Neurologists</a>
+                </div></a> 
+
+             <a  style="text-decoration: none;" href="ono.html">  <div class="specialty-box">
+                    <h2>Oncology</h2>
+                    <p>Oncologists treat various types of cancer. They provide cancer care, including chemotherapy, radiation therapy, and surgery.</p>
+                    <a href="oncology-doctors.html" class="specialty-link">Find Oncologists</a>
+                </div></a> 
+
+      <a style="text-decoration: none;" href="gas.html">         <div class="specialty-box">
+                    <h2>Gastroenterology</h2>
+                    <p>Gastroenterologists specialize in digestive system health, treating conditions like irritable bowel syndrome (IBS), acid reflux, and liver diseases.</p>
+                    <a href="gastroenterology-doctors.html" class="specialty-link">Find Gastroenterologists</a>
+                </div></a> 
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <h2>About Us</h2>
+            <p>
+                Medi-help is committed to providing high-quality healthcare services to our community. 
+                Our team works tirelessly to ensure that every patient receives the best care possible.
+            </p>
+
+            <h3>Our Mission</h3>
+            <p>
+                To enhance the health and well-being of the individuals we serve through compassionate care, 
+                innovative solutions, and continuous improvement in our services.
+            </p>
+
+            <h3>Services We Offer</h3>
+            <ul>
+                <li>Emergency Care</li>
+                <li>Health Information</li>
+                <li>Specialty Services</li>
+                <li>Top Doctors</li>
+            </ul>
+
+            <h3>Contact Us</h3>
+            <p>Email: <a href="mailto:medihelp@gmail.com">medihelp@gmail.com</a></p>
+            <p>Phone: ***********</p>
+            <p>Address: Not an official address</p>
+        </div>
+    </footer>
+
+</body>
+</html>

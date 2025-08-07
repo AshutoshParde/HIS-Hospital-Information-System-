@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardiologist Directory</title>
+    <style>
+        /* Body and general layout */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            padding-top: 60px; /* Added padding to avoid content under the fixed header */
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #343a40;
+            color: #fff;
+            padding: 10px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        header nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        .logo a {
+            color: #fff;
+            font-size: 24px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+        }
+        nav ul li {
+            margin: 0 10px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s ease-in-out;
+        }
+        nav ul li a:hover {
+            color: #5cb85c;
+        }
+        .button, .appointment-btn {
+            padding: 5px 15px;
+            background-color: #5cb85c;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .button:hover, .appointment-btn:hover {
+            background-color: #4cae4c;
+        }
+        .appointment-btn {
+            margin-left: 20px;
+        }
+
+        /* Slideshow Styling */
+        .slideshow-container {
+            position: relative;
+            width: 100%;
+            height: 100vh; /* Fullscreen height */
+            margin: 0;
+            overflow: hidden;
+        }
+        .mySlides {
+            display: none;
+            width: 100%;
+            height: 100vh; /* Fullscreen height */
+            object-fit: cover; /* Ensure images cover the container */
+            position: relative;
+            animation: fade 1.5s ease-in-out;
+        }
+        .image-button {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 15px 30px;
+            background-color: rgba(255, 0, 0, 0.8);
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+        }
+        .image-button:hover {
+            background-color: rgba(255, 0, 0, 1);
+        }
+        @keyframes fade {
+            from { opacity: 0.4; }
+            to { opacity: 1; }
+        }
+
+        /* Profile Cards */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .profile-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            width: 260px;
+            text-align: center;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+        .profile-card:hover {
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            transform: translateY(-5px);
+        }
+        .profile-card h2 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .profile-card p {
+            color: #777;
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .profile-card .specialization {
+            color: #5cb85c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .profile-card .hospital {
+            font-weight: bold;
+            color: #5cb85c;
+        }
+        .profile-card .location {
+            font-style: italic;
+            color: #555;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .profile-card {
+                width: 45%;
+            }
+        }
+        @media (max-width: 480px) {
+            .profile-card {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#home">Medi-help</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dochomepage.html">Features</a></li>
+                <li><a href="specility.html">Back</a></li>
+            </ul>
+            <a href="https://www.google.com/maps/search/gynecologist+near+me/@20.9685694,77.7642144,13z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">
+                <button class="appointment-btn">Gynecologists Hospital</button>
+            </a>
+        </nav>
+    </header>
+
+
+    <!-- Slideshow -->
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="blood.jpg" alt="Blood Donation Image 1">
+            <button class="image-button" onclick="scrollToSection('donate-now')">Donate Now</button>
+        </div>
+
+        
+    </div>
+
+    <div class="container">
+        <div class="profile-card" data-name="Dr. Saroj Barade" data-hospital="Dr. Barade Hospital" data-location="Irwin Chowk">
+            <h2>Dr. Saroj Barade</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Dr. Barade Hospital</p>
+            <p class="location">Location: Irwin Chowk</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Rupali Bhasme" data-hospital="Ashant Hospital" data-location="Pawan Nagar, Amravati">
+            <h2>Dr. Rupali Bhasme</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Ashant Hospital</p>
+            <p class="location">Location: Pawan Nagar, Amravati</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Saraj Barbde" data-hospital="Dr. Barbade Hospital" data-location="Irwin Chowk, Amt">
+            <h2>Dr. Saraj Barbde</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Dr. Barbade Hospital</p>
+            <p class="location">Location: Irwin Chowk, Amt</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Rupali Bhasme" data-hospital="Ashant Hospital" data-location="Pawan Nagar, Amt">
+            <h2>Dr. Rupali Bhasme</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Ashant Hospital</p>
+            <p class="location">Location: Pawan Nagar, Amt</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Supriya Chaudhari" data-hospital="Chaudhari Hospital" data-location="Rajapeth, Amt">
+            <h2>Dr. Supriya Chaudhari</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Chaudhari Hospital</p>
+            <p class="location">Location: Rajapeth, Amt</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Rashmi Nagalkar" data-hospital="Dr. Nagalkar Nursing Home" data-location="Rajapeth, Amt">
+            <h2>Dr. Rashmi Nagalkar</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Dr. Nagalkar Nursing Home</p>
+            <p class="location">Location: Rajapeth, Amt</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Jayprakash Banker" data-hospital="Dr. Banker Orthopaedic Hospital" data-location="Shegaon Naka">
+            <h2>Dr. Jayprakash Banker</h2>
+            <p class="specialization">Orthologist</p>
+            <p class="hospital">Dr. Banker Orthopaedic Hospital</p>
+            <p class="location">Location: Shegaon Naka</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Saroj Barade" data-hospital="Dr. Barade Hospital" data-location="Irwin Chowk">
+            <h2>Dr. Saroj Barade</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Dr. Barade Hospital</p>
+            <p class="location">Location: Irwin Chowk</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Rupali Bhasme" data-hospital="Ashant Hospital" data-location="Pawan Nagar">
+            <h2>Dr. Rupali Bhasme</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Ashant Hospital</p>
+            <p class="location">Location: Pawan Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Anita Verma" data-hospital="Verma Women's Health Clinic" data-location="Ram Nagar">
+            <h2>Dr. Anita Verma</h2>
+            <p class="specialization">Gynecologist</p>
+            <p class="hospital">Verma Women's Health Clinic</p>
+            <p class="location">Location: Ram Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Gauri Desai" data-hospital="Desai Women's Hospital" data-location="Gokul Nagar">
+            <h2>Dr. Gauri Desai</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Desai Women's Hospital</p>
+            <p class="location">Location: Gokul Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Anuradha Kale" data-hospital="Kale Women's Clinic" data-location="Ram Nagar">
+            <h2>Dr. Anuradha Kale</h2>
+            <p class="specialization">Gynecologist</p>
+            <p class="hospital">Kale Women's Clinic</p>
+            <p class="location">Location: Ram Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Tara Bansal" data-hospital="Bansal Women's Health" data-location="Rajkamal">
+            <h2>Dr. Tara Bansal</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Bansal Women's Health</p>
+            <p class="location">Location: Rajkamal</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Priti Joshi" data-hospital="Joshi Women’s Health Center" data-location="Shankar Nagar">
+            <h2>Dr. Priti Joshi</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Joshi Women’s Health Center</p>
+            <p class="location">Location: Shankar Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Namita Rane" data-hospital="Rane Women's Clinic" data-location="Shankar Nagar">
+            <h2>Dr. Namita Rane</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Rane Women's Clinic</p>
+            <p class="location">Location: Shankar Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Nisha Kothari" data-hospital="Kothari Women's Health" data-location="Balaji Nagar">
+            <h2>Dr. Nisha Kothari</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Kothari Women's Health</p>
+            <p class="location">Location: Balaji Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Aditi Mane" data-hospital="Mane Women's Care" data-location="Ambika Nagar">
+            <h2>Dr. Aditi Mane</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Mane Women's Care</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Sneha Choudhary" data-hospital="Choudhary Women's Hospital" data-location="Dhanwantri Nagar">
+            <h2>Dr. Sneha Choudhary</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Choudhary Women's Hospital</p>
+            <p class="location">Location: Dhanwantri Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Aarti Patil" data-hospital="Patil Women's Clinic" data-location="Aashirwad Nagar">
+            <h2>Dr. Aarti Patil</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Patil Women's Clinic</p>
+            <p class="location">Location: Aashirwad Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Priti Kadam" data-hospital="Kadam Women's Health" data-location="Ambika Nagar">
+            <h2>Dr. Priti Kadam</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Kadam Women's Health</p>
+            <p class="location">Location: Ambika Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Nisha Kulkarni" data-hospital="Kulkarni Women's Health" data-location="Rajkamal">
+            <h2>Dr. Nisha Kulkarni</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Kulkarni Women's Health</p>
+            <p class="location">Location: Rajkamal</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Smita Patil" data-hospital="Patil Women's Clinic" data-location="Aashirwad Nagar">
+            <h2>Dr. Smita Patil</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Patil Women's Clinic</p>
+            <p class="location">Location: Aashirwad Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Asha Deshmukh" data-hospital="Deshmukh Women's Care" data-location="Gokul Nagar">
+            <h2>Dr. Asha Deshmukh</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Deshmukh Women's Care</p>
+            <p class="location">Location: Gokul Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Gayatri Rane" data-hospital="Rane Women's Clinic" data-location="Nandanvan">
+            <h2>Dr. Gayatri Rane</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Rane Women's Clinic</p>
+            <p class="location">Location: Nandanvan</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Aniket Kadam" data-hospital="Kadam Women's Hospital" data-location="Gokul Nagar">
+            <h2>Dr. Aniket Kadam</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Kadam Women's Hospital</p>
+            <p class="location">Location: Gokul Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Nisha Rane" data-hospital="Rane Women's Clinic" data-location="Rukhmini Nagar">
+            <h2>Dr. Nisha Rane</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Rane Women's Clinic</p>
+            <p class="location">Location: Rukhmini Nagar</p>
+        </div>
+        
+        <div class="profile-card" data-name="Dr. Karan Naik" data-hospital="Sant Acut Maharaj Hospital" data-location="Malkheda Road">
+            <h2>Dr. Karan Naik</h2>
+            <p class="specialization">Gynaecologist</p>
+            <p class="hospital">Sant Acut Maharaj Hospital</p>
+            <p class="location">Location: Malkheda Road</p>
+        </div>
+        
+    </div>
+    <!-- JavaScript for Slideshow -->
+    <script>
+        let slideIndex = 0;
+
+        function showSlides() {
+            let slides = document.querySelectorAll(".mySlides");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  // Hide all slides
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+            slides[slideIndex - 1].style.display = "block";  // Show the current slide
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+
+        showSlides();  // Initialize the slideshow
+    </script>
+</body>
+</html>

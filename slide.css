@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; /* Ensure vertical scrolling is enabled */
+}
+
+main {
+    min-height: 100vh; /* Ensure main takes full height */
+}
+
+.hero-section {
+    padding: 20px; /* Add padding to ensure there's space */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+    overflow: hidden; /* Hide overflow for sliding effect */
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    overflow: hidden; /* Hide overflow for sliding effect */
+    width: 100%;
+}
+
+.box-container {
+    display: flex;
+    flex-direction: row; /* Ensure boxes are in a row */
+    animation: slide 15s linear infinite; /* Sliding animation */
+    /* Set width to accommodate double the boxes for seamless transition */
+    width: calc(200px * 14); /* 7 original + 7 duplicates */
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0); /* Start at original position */
+    }
+    100% {
+        transform: translateX(-50%); /* Slide left by half the container width */
+    }
+}
+
+.box {
+    width: 200px; /* Fixed width for boxes */
+    height: 150px; /* Fixed height for boxes */
+    margin: 10px; /* Add some spacing */
+    background-color: #f9f9f9; /* Box background color */
+    border-radius: 8px; /* Rounded corners */
+    text-align: center; /* Center text */
+    padding: 20px; /* Padding inside boxes */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Shadow effect */
+    transition: transform 0.2s; /* Smooth hover effect */
+}
+
+.box:hover {
+    transform: scale(1.05); /* Scale effect on hover */
+}
+
+.icon {
+    font-size: 30px; /* Adjust icon size */
+}

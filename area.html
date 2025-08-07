@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area Information</title>
+    <style>
+        /* Background Style */
+        body {
+            background: linear-gradient(135deg, #2C3E50, #34495E); /* Dark grayish blue to dark gray */
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #ecf0f1; /* Light text for dark mode */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Ensure the footer is at the bottom */
+        }
+
+        /* Header Style */
+        header {
+            background-color: rgba(255, 255, 255, 0.9); /* White with slight transparency */
+            padding: 20px 0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        nav .logo a {
+            font-size: 24px;
+            color: #2C3E50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-right: 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #2C3E50;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #1ABC9C;
+        }
+
+        nav ul li a span {
+            margin-right: 5px; /* Adds a space between the icon and the text */
+        }
+
+        /* Button Style */
+        .appointment-btn {
+            padding: 10px 20px;
+            background-color: #1ABC9C;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .appointment-btn:hover {
+            background-color: #16A085;
+        }
+
+        /* Main Container */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 columns per row */
+            gap: 20px;
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+        }
+
+        .box .icon {
+            font-size: 50px;
+            color: #1ABC9C;
+            margin-bottom: 10px;
+        }
+
+        .box h2 {
+            font-size: 22px;
+            margin: 0;
+            color: #2C3E50;
+        }
+
+        /* Footer Style */
+        footer {
+            background-color: rgba(44, 62, 80, 0.9);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: auto; /* Ensures it sticks to the bottom */
+        }
+
+        footer h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Footer links */
+        footer ul {
+            list-style-type: none;
+            padding: 0;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        footer ul li {
+            margin: 0 15px;
+        }
+
+        footer ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        footer ul li a:hover {
+            color: #1ABC9C;
+        }
+
+        /* Social Media Icons */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            font-size: 30px;
+            margin: 0 10px;
+            color: white;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #1ABC9C;
+        }
+
+        /* Responsive Design: Stack items for smaller screens */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr); /* 2 columns per row on smaller screens */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                grid-template-columns: 1fr; /* 1 column per row on very small screens */
+            }
+        }
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            text-align: left;
+            margin-top: 20px;
+        }
+    
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    
+        footer h2, footer h3 {
+            margin-top: 15px;
+        }
+        .pos{
+            box-decoration-break: none;
+        }
+    
+        footer p {
+            line-height: 1.6;
+        }
+    
+        footer ul {
+            list-style-type: none;
+            padding: 0;
+        }
+    
+        footer ul li {
+            padding: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with Updated Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#home">Medi-help</a>
+            </div>
+            <ul>
+                <li><a href="index.html"><span>🏠</span> Home</a></li>
+                <li><a href="javascript:history.back()"><span>🔙</span> Back</a></li>
+            </ul>
+            <a href="https://www.google.com/maps/search/nearest+hospital+to+me/@20.903977,77.6058502,29244m/data=!3m2!1e3!4b1!5m2!1e4!1e1?entry=ttu&g_ep=EgoyMDI0MTAwOS4wIKXMDSoASAFQAw%3D%3D">
+                <button class="appointment-btn">Nearest Hospital</button>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main Content: Area and Hospital Information -->
+    <main>
+        <div style="text-decoration:none;"  class="container">
+            <!-- Panchvati Box -->
+            <a href="https://www.google.com/maps/search/panchwati+nearby+hospital+in+amravati/@20.9386796,77.7451022,14z/data=!3m1!4b1!5m2!1e4!1e1?entry=ttu&g_ep=EgoyMDI0MTAxNS4wIKXMDSoASAFQAw%3D%3D">
+                <div class="box" onclick="showInfo('Panchvati')">
+                    <div class="icon">🏙️</div>
+                    <h2>Panchvati</h2>
+                </div>
+            </a>
+
+            <!-- Kathora Naka Box -->
+            <a href="https://www.google.com/maps/search/kathora+naka+nearby+hospital/@20.9396406,77.7335764,14z/data=!5m2!1e4!1e1?entry=ttu&g_ep=EgoyMDI0MTAxNS4wIKXMDSoASAFQAw%3D%3D">
+                <div class="box" onclick="showInfo('Kathora Naka')">
+                    <div class="icon">🏡</div>
+                    <h2>Kathora Naka</h2>
+                </div>
+            </a>
+
+         <a href="https://www.google.com/maps/search/navsari++near+by+hospital/@20.951361,72.9213355,14z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">
+
+          <!-- Navsari Box -->
+            <div class="box" onclick="showInfo('Navsari')">
+                <div class="icon">🌆</div>
+                <h2>Navsari</h2>
+            </div>
+        </a>  
+          <a href="https://www.google.com/maps/search/Irwin+Square+near+by+hospital/@20.933753,77.7584855,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">  <!-- Irwin Box -->
+            <div class="box" onclick="showInfo('Irwin')">
+                <div class="icon">🌄</div>
+                <h2>Irwin</h2>
+            </div>
+        </a>
+
+         <a href="https://www.google.com/maps/search/rajapeth+near+hospital/@20.9337777,77.7507338,15z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">   <!-- Rajapeth Box -->
+            <div class="box" onclick="showInfo('Rajapeth')">
+                <div class="icon">🌅</div>
+                <h2>Rajapeth</h2>
+            </div></a>
+
+         <a href="https://www.google.com/maps/search/rajkamal+nearby+hospital+amravati/@20.9229436,77.748769,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">   <!-- Rajkamal Box -->
+            <div class="box" onclick="showInfo('Rajkamal')">
+                <div class="icon">🌳</div>
+                <h2>Rajkamal</h2>
+            </div></a>
+
+            <a href="https://www.google.com/maps/search/jasthamb+near+by+hospital/@20.9229635,77.7487475,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D"><!-- Jasthamb Box -->
+            <div class="box" onclick="showInfo('Jasthamb')">
+                <div class="icon">🏞️</div>
+                <h2>Jaistambh</h2>
+            </div></a>
+
+            <a href="https://www.google.com/maps/search/dasturnager+near+by+hospital/@20.9229834,77.748726,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">
+            <!-- Dasturnager Box -->
+            <div class="box" onclick="showInfo('Dasturnager')">
+                <div class="icon">🏙️</div>
+                <h2>Dasturnager</h2>
+            </div></a>
+
+            <!-- Bus Depot Box --><a href="https://www.google.com/maps/search/bus+depo+near+by+hospital+amravati/@20.9230629,77.7486402,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">
+            <div class="box" onclick="showInfo('Bus Depot')">
+                <div class="icon">🚌</div>
+                <h2>Bus Depot</h2>
+            </div>
+        </a>
+            <!-- 
+        Railway Station Box -->
+          <a href="https://www.google.com/maps/search/railway+station+near+by+hospital+amravati/@20.9230828,77.7486188,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D"> <div class="box" onclick="showInfo('Railway Station')">
+                <div class="icon">🚉</div>
+                <h2>Railway Station</h2>
+            </div></a> 
+
+          <a href="https://www.google.com/maps/search/badner+near+by+hospital+amravati/@20.9231226,77.7485758,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MTAxNi4wIKXMDSoASAFQAw%3D%3D">  <!-- Badnera Box -->
+            <div class="box" onclick="showInfo('Badnera')">
+                <div class="icon">🏙️</div>
+                <h2>Badnera</h2>
+            </div></a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    
+    <footer>
+        <div class="footer-container">
+            <h2>About Us</h2>
+            <p>
+                Medi-help is committed to providing high-quality healthcare services to our community. 
+                Our team are join recently and  works tirelessly to ensure that every patient receives 
+                the best care possible.
+            </p>
+            <h3>Our Mission</h3>
+            <p>
+                To enhance the health and well-being of the individuals we serve through compassionate care, 
+                innovative solutions, and continuous improvement in our services.
+            </p>
+            
+            <h3>Services We Offer</h3>
+            <ul>
+                <li>Emergency Care</li>
+                <li>health info</li>
+                <li>Specialty Services</li>
+                <li>top Doctors</li>
+                <li></li>
+            </ul>
+    
+            <h3>Contact Us</h3>
+            <p>Email: medihelp#gmail.com</p>
+            <p>Phone: ***********</p>
+            <p>Address:not a official address</p>
+        </div>
+
+    <script src="area.js"></script>
+</body>
+</html>

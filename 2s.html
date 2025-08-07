@@ -1,0 +1,2799 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top Doctors in Amravati</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+        th, td {
+            text-align: left;
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        input {
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 100%;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="scheme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <a href="#home">Medi-help</a>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dochomepage.html">Doctors</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="index.html">Contact</a></li>
+            <li><a href="scheme.html">Scheme</a></li>
+        </ul>
+        <button class="appointment-btn">Find Nearest Hospital</button>
+    </nav>
+
+    <h2>Hospitals</h2>
+    <table id="doctorTable">
+        <tr>
+            <th>
+                Doctor Name
+                <input type="text" id="nameSearch" onkeyup="filterTable()">
+            </th>
+            <th>
+                Specialty
+                <input type="text" id="specialtySearch" onkeyup="filterTable()">
+            </th>
+            <th>
+                Hospital
+                <input type="text" id="hospitalSearch" onkeyup="filterTable()">
+            </th>
+            <th>
+                Location
+                <input type="text" id="locationSearch" onkeyup="filterTable()">
+            </th>
+        </tr>
+        <tr>
+            <td>1. Dr. Jayprakash Banker </td>
+            <td> Orthologist </td>
+            <td> Dr. Banker Orthopaedic Hospital </td>
+            <td> Shegaon Naka</td>
+        </tr>
+        <tr>
+            <td>2. Dr. Rajesh Sharma </td>
+            <td> Paediatrician </td>
+            <td> Sharma Maternity &amp; Children Hospital </td>
+            <td> Nawathe Plot</td>
+        </tr>
+        <tr>
+            <td>3. Dr. Baburao Idlye </td>
+            <td> Physician </td>
+            <td> Rajkamal Hospital </td>
+            <td> Rajkamal</td>
+        </tr>
+        <tr>
+            <td>4. Dr. Harish Bhante </td>
+            <td> Physician </td>
+            <td> Bhante Medical Center </td>
+            <td> Rajkamal Square</td>
+        </tr>
+        <tr>
+            <td>5. Dr. Mustafa Sabir </td>
+            <td> Physician </td>
+            <td> Burhani Hospital </td>
+            <td> Amba Peth</td>
+        </tr>
+        <tr>
+            <td>6. Dr. Saroj Barade </td>
+            <td> Gynaecologist </td>
+            <td> Dr. Barade Hospital </td>
+            <td> Irwin Chowk</td>
+        </tr>
+        <tr>
+            <td>7. Dr. Rajendra Nistane </td>
+            <td> Paediatrician </td>
+            <td> Chiranjivi Hospital </td>
+            <td> Irwin Chowk</td>
+        </tr>
+        <tr>
+            <td>8. Dr. Ameet Bhasme </td>
+            <td> Homeopath </td>
+            <td> Ashant Hospital </td>
+            <td> Pawan Nagar</td>
+        </tr>
+        <tr>
+            <td>9. Dr. Rupali Bhasme </td>
+            <td> Gynaecologist </td>
+            <td> Ashant Hospital </td>
+            <td> Pawan Nagar</td>
+        </tr>
+        <tr>
+            <td>10. Dr. Sikandar Advani </td>
+            <td> Neurosurgeon </td>
+            <td> Radiant Super Specialty Hospital </td>
+            <td> Rukhmini Nagar</td>
+        </tr>
+        <tr>
+            <td>11. Dr. Anand B. Kakani </td>
+            <td> Neurosurgeon </td>
+            <td> Radiant Super Specialty Hospital </td>
+            <td> Rukhmini Nagar</td>
+        </tr>
+    <tr>
+        <td>12. Dr. Seema Advani </td>
+        <td> Pathologist </td>
+        <td> Radiant Hospital </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>13. Dr. Nisha Deshmukh </td>
+        <td> Dermatologist </td>
+        <td> Deshmukh Skin Care Clinic </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>14. Dr. Vikram Jadhav </td>
+        <td> Cardiologist </td>
+        <td> HeartCare Center </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>15. Dr. Priya Kulkarni </td>
+        <td> Dentist </td>
+        <td> Kulkarni Dental Clinic </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>16. Dr. Rahul Choudhary </td>
+        <td> ENT Specialist </td>
+        <td> Choudhary ENT Hospital </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>17. Dr. Manisha Thakur </td>
+        <td> Physiotherapist </td>
+        <td> Thakur Physiotherapy Center </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>18. Dr. Sunil Patil </td>
+        <td> General Surgeon </td>
+        <td> Patil Surgical Hospital </td>
+        <td> Bhaji Market</td>
+    </tr>
+    <tr>
+        <td>19. Dr. Anita Verma </td>
+        <td> Gynecologist </td>
+        <td> Verma Women&#39;s Health Clinic </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>20. Dr. Deepak Jadhav </td>
+        <td> Oncologist </td>
+        <td> Jadhav Cancer Center </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>21. Dr. Suresh Joshi </td>
+        <td> Gastroenterologist </td>
+        <td> Joshi Gastro Clinic </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>22. Dr. Kavita Patil </td>
+        <td> Orthodontist </td>
+        <td> Smile Dental Care </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>23. Dr. Arjun Joshi </td>
+        <td> Pediatrician </td>
+        <td> Kids Health Clinic </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>24. Dr. Radhika Sinha </td>
+        <td> Endocrinologist </td>
+        <td> Sinha Diabetes Care </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>25. Dr. Amar Patil </td>
+        <td> Urologist </td>
+        <td> Patil Urology Clinic </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>26. Dr. Sita Gupte </td>
+        <td> Psychiatrist </td>
+        <td> Gupte Mental Wellness </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>27. Dr. Ramesh Kadam </td>
+        <td> Nephrologist </td>
+        <td> Kadam Kidney Care </td>
+        <td> Vishnu Nagar</td>
+    </tr>
+    <tr>
+        <td>28. Dr. Shweta Pawar </td>
+        <td> Homeopath </td>
+        <td> Pawar Homeopathy Clinic </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>29. Dr. Nitin Jadhav </td>
+        <td> Cardiologist </td>
+        <td> Heart Specialist Hospital </td>
+        <td> Nawathe Plot</td>
+    </tr>
+    <tr>
+        <td>30. Dr. Tejas Patil </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Patil Ortho Clinic </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>31. Dr. Gauri Desai </td>
+        <td> Gynaecologist </td>
+        <td> Desai Women&#39;s Hospital </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>32. Dr. Sandeep More </td>
+        <td> Dentist </td>
+        <td> More Dental Clinic </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>33. Dr. Rohan Deshmukh </td>
+        <td> General Physician </td>
+        <td> Deshmukh Medical Center </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>34. Dr. Pooja Patil </td>
+        <td> Dermatologist </td>
+        <td> Skin Health Clinic </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>35. Dr. Aishwarya Kothari </td>
+        <td> ENT Specialist </td>
+        <td> Kothari ENT Clinic </td>
+        <td> Amba Peth</td>
+    </tr>
+    <tr>
+        <td>36. Dr. Vikas Bansode </td>
+        <td> Cardiothoracic Surgeon </td>
+        <td> Bansode Heart Hospital </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>37. Dr. Sneha Joshi </td>
+        <td> Physiotherapist </td>
+        <td> Joshi Physio Clinic </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>38. Dr. Ritesh Gawande </td>
+        <td> Orthopedic Surgeon </td>
+        <td> Gawande Ortho Center </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>39. Dr. Anjali Salunke </td>
+        <td> Paediatrician </td>
+        <td> Salunke Child Care </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>40. Dr. Saurabh Thakur </td>
+        <td> Psychiatrist </td>
+        <td> Thakur Mental Health Center </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>41. Dr. Meena Rane </td>
+        <td> General Surgeon </td>
+        <td> Rane Surgical Hospital </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>42. Dr. Neeraj Patil </td>
+        <td> Nephrologist </td>
+        <td> Patil Kidney Hospital </td>
+        <td> Vishnu Nagar</td>
+    </tr>
+    <tr>
+        <td>43. Dr. Anuradha Kale </td>
+        <td> Gynecologist </td>
+        <td> Kale Women&#39;s Clinic </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>44. Dr. Aditya Kadam </td>
+        <td> Oncologist </td>
+        <td> Kadam Cancer Care </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>45. Dr. Vidya Joshi </td>
+        <td> Gastroenterologist </td>
+        <td> Joshi Digestive Clinic </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>46. Dr. Rupal Nistane </td>
+        <td> Homeopath </td>
+        <td> Nistane Homeopathy Clinic </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>47. Dr. Abhishek Mane </td>
+        <td> Physiotherapist </td>
+        <td> Mane Physio Center </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>48. Dr. Kavya Sharma </td>
+        <td> Dentist </td>
+        <td> Smile Bright Dental Clinic </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>49. Dr. Mohan Bhosale </td>
+        <td> General Physician </td>
+        <td> Bhosale Medical Practice </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>50. Dr. Neha Shetty </td>
+        <td> Dermatologist </td>
+        <td> Shetty Skin Clinic </td>
+        <td> Gokul Nagar</td>
+   
+    <tr>
+        <td>51. Dr. Vinay Deshmukh </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Deshmukh Ortho Center </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>52. Dr. Tara Bansal </td>
+        <td> Gynaecologist </td>
+        <td> Bansal Women&#39;s Health </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>53. Dr. Omkar Salunkhe </td>
+        <td> Pediatrician </td>
+        <td> Salunkhe Children&#39;s Hospital </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>54. Dr. Kritika Rane </td>
+        <td> Cardiologist </td>
+        <td> Heartbeat Clinic </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>55. Dr. Sandeep Thakur </td>
+        <td> ENT Specialist </td>
+        <td> Thakur Ear Nose &amp; Throat Clinic </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>56. Dr. Mehul Jadhav </td>
+        <td> Dermatologist </td>
+        <td> Skin Solutions Clinic </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>57. Dr. Preeti Pawar </td>
+        <td> Physiotherapist </td>
+        <td> Pawar Rehabilitation Center </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>58. Dr. Anand Kothari </td>
+        <td> Nephrologist </td>
+        <td> Kothari Kidney Clinic </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>59. Dr. Shubham Patil </td>
+        <td> Oncologist </td>
+        <td> Patil Cancer Center </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>60. Dr. Shaila Desai </td>
+        <td> Endocrinologist </td>
+        <td> Desai Diabetes &amp; Thyroid Clinic </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>61. Dr. Kiran Kadam </td>
+        <td> General Surgeon </td>
+        <td> Kadam Surgical Hospital </td>
+        <td> Nawathe Plot</td>
+    </tr>
+    <tr>
+        <td>62. Dr. Priti Joshi </td>
+        <td> Gynaecologist </td>
+        <td> Joshi Women’s Health Center </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>63. Dr. Sameer Gawande </td>
+        <td> Cardiothoracic Surgeon </td>
+        <td> Gawande Heart Institute </td>
+        <td> Rajkamal Square</td>
+    </tr>
+    <tr>
+        <td>64. Dr. Vinita Kale </td>
+        <td> Homeopath </td>
+        <td> Kale Homeopathy Clinic </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>65. Dr. Rahul Deshmukh </td>
+        <td> General Physician </td>
+        <td> Deshmukh Medical Services </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>66. Dr. Meera Joshi </td>
+        <td> Psychiatrist </td>
+        <td> Joshi Mental Wellness </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>67. Dr. Pranay Bhosale </td>
+        <td> Orthodontist </td>
+        <td> Bhosale Orthodontics </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>68. Dr. Nandita Sharma </td>
+        <td> Neurologist </td>
+        <td> Sharma Neuro Clinic </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>69. Dr. Ashok Patil </td>
+        <td> General Practitioner </td>
+        <td> Patil Family Clinic </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>70. Dr. Ritu Deshmukh </td>
+        <td> Pediatrician </td>
+        <td> Deshmukh Kids Care </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>71. Dr. Kabir Choudhary </td>
+        <td> Gastroenterologist </td>
+        <td> Choudhary Digestive Health </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>72. Dr. Tanvi Salunke </td>
+        <td> Dermatologist </td>
+        <td> Salunke Skin Care </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>73. Dr. Sumit More </td>
+        <td> General Surgeon </td>
+        <td> More Surgical Center </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>74. Dr. Shreya Bansal </td>
+        <td> ENT Specialist </td>
+        <td> Bansal ENT Clinic </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>75. Dr. Hitesh Jadhav </td>
+        <td> Nephrologist </td>
+        <td> Jadhav Kidney Center </td>
+        <td> Vishnu Nagar</td>
+    </tr>
+    <tr>
+        <td>76. Dr. Namita Rane </td>
+        <td> Gynaecologist </td>
+        <td> Rane Women&#39;s Clinic </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>77. Dr. Kunal Patil </td>
+        <td> Oncologist </td>
+        <td> Patil Cancer Care </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>78. Dr. Aditi Nistane </td>
+        <td> Pediatrician </td>
+        <td> Nistane Child Health </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>79. Dr. Reema Gawande </td>
+        <td> Cardiologist </td>
+        <td> Gawande Heart Clinic </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>80. Dr. Amit Kulkarni </td>
+        <td> Physiotherapist </td>
+        <td> Kulkarni Physio Center </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>81. Dr. Isha Sinha </td>
+        <td> Endocrinologist </td>
+        <td> Sinha Hormone Health </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>82. Dr. Prakash Salunkhe </td>
+        <td> Orthopedic Surgeon </td>
+        <td> Salunkhe Ortho Hospital </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>83. Dr. Bhavana Jadhav </td>
+        <td> Dermatologist </td>
+        <td> Jadhav Skin Institute </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>84. Dr. Siddharth Desai </td>
+        <td> General Physician </td>
+        <td> Desai Medical Practice </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>85. Dr. Nisha Kothari </td>
+        <td> Gynaecologist </td>
+        <td> Kothari Women&#39;s Health </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>86. Dr. Rahul Jadhav </td>
+        <td> Gastroenterologist </td>
+        <td> Jadhav Digestive Clinic </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>87. Dr. Asha Patil </td>
+        <td> Pediatrician </td>
+        <td> Patil Kids Hospital </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>88. Dr. Kiran Rane </td>
+        <td> Neurologist </td>
+        <td> Rane Neuro Clinic </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>89. Dr. Deepa Joshi </td>
+        <td> Psychiatrist </td>
+        <td> Joshi Mental Health Clinic </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>90. Dr. Varun Bansode </td>
+        <td> Cardiologist </td>
+        <td> Bansode Heart Clinic </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>91. Dr. Kanika Pawar </td>
+        <td> Dermatologist </td>
+        <td> Pawar Skin Center </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>92. Dr. Santosh Kadam </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Kadam Ortho Clinic </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>93. Dr. Aditi Mane </td>
+        <td> Gynaecologist </td>
+        <td> Mane Women&#39;s Care </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>94. Dr. Sanjay More </td>
+        <td> General Surgeon </td>
+        <td> More Surgical Center </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>95. Dr. Snehal Bhosale </td>
+        <td> Homeopath </td>
+        <td> Bhosale Homeopathy Clinic </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>96. Dr. Himanshu Joshi </td>
+        <td> ENT Specialist </td>
+        <td> Joshi ENT Hospital </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>97. Dr. Avni Kulkarni </td>
+        <td> General Physician </td>
+        <td> Kulkarni Medical Center </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>98. Dr. Akash Patil </td>
+        <td> Nephrologist </td>
+        <td> Patil Kidney Hospital </td>
+        <td> Vishnu Nagar</td>
+    </tr>
+    <tr>
+        <td>99. Dr. Shruti Rane </td>
+        <td> Dermatologist </td>
+        <td> Rane Skin Solutions </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>100. Dr. Dinesh Deshmukh </td>
+        <td> Orthopedic Surgeon </td>
+        <td> Deshmukh Ortho Institute </td>
+        <td> Ram Nagar</td>
+    </tr>
+ 
+    <tr>
+        <td>101. Dr. Riya Patil </td>
+        <td> Pediatrician </td>
+        <td> Patil Kids Clinic </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>102. Dr. Abhishek Joshi </td>
+        <td> Cardiologist </td>
+        <td> Joshi Heart Care </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>103. Dr. Sneha Choudhary </td>
+        <td> Gynaecologist </td>
+        <td> Choudhary Women&#39;s Hospital </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>104. Dr. Varun Jadhav </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Jadhav Ortho Hospital </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>105. Dr. Pooja Salunkhe </td>
+        <td> Dermatologist </td>
+        <td> Salunkhe Skin Clinic </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>106. Dr. Nitin Bansal </td>
+        <td> General Surgeon </td>
+        <td> Bansal Surgical Center </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>107. Dr. Kavita Mane </td>
+        <td> Neurologist </td>
+        <td> Mane Neuro Institute </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>108. Dr. Vikram Rane </td>
+        <td> Oncologist </td>
+        <td> Rane Cancer Care </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>109. Dr. Sheetal Kothari </td>
+        <td> Endocrinologist </td>
+        <td> Kothari Hormone Clinic </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>110. Dr. Rakesh Kadam </td>
+        <td> Gastroenterologist </td>
+        <td> Kadam Digestive Health </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>111. Dr. Meenal Deshmukh </td>
+        <td> General Practitioner </td>
+        <td> Deshmukh Family Health </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>112. Dr. Deepak Jadhav </td>
+        <td> ENT Specialist </td>
+        <td> Jadhav ENT Hospital </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>113. Dr. Nisha Pawar </td>
+        <td> Physiotherapist </td>
+        <td> Pawar Rehabilitation Center </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>114. Dr. Tejas Rane </td>
+        <td> Pediatrician </td>
+        <td> Rane Children&#39;s Clinic </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>115. Dr. Sarita Gawande </td>
+        <td> Cardiologist </td>
+        <td> Gawande Heart Institute </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>116. Dr. Aarti Patil </td>
+        <td> Gynaecologist </td>
+        <td> Patil Women&#39;s Clinic </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>117. Dr. Rohit Bhosale </td>
+        <td> Orthopedic Surgeon </td>
+        <td> Bhosale Ortho Center </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>118. Dr. Supriya Joshi </td>
+        <td> Dermatologist </td>
+        <td> Joshi Skin Care </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>119. Dr. Ashish Desai </td>
+        <td> General Physician </td>
+        <td> Desai Medical Clinic </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>120. Dr. Alok Kulkarni </td>
+        <td> Nephrologist </td>
+        <td> Kulkarni Kidney Center </td>
+        <td> Shankar Nagar</td>
+    </tr>
+    <tr>
+        <td>121. Dr. Riya Salunkhe </td>
+        <td> Pediatrician </td>
+        <td> Salunkhe Kids Health </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>122. Dr. Kunal Joshi </td>
+        <td> Oncologist </td>
+        <td> Joshi Cancer Care </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>123. Dr. Samir Bansal </td>
+        <td> Endocrinologist </td>
+        <td> Bansal Hormone Clinic </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>124. Dr. Priti Kadam </td>
+        <td> Gynaecologist </td>
+        <td> Kadam Women&#39;s Health </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>125. Dr. Manish Patil </td>
+        <td> General Surgeon </td>
+        <td> Patil Surgical Hospital </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>126. Dr. Priyanka Deshmukh </td>
+        <td> ENT Specialist </td>
+        <td> Deshmukh ENT Center </td>
+        <td> Vishnu Nagar</td>
+    </tr>
+    <tr>
+        <td>127. Dr. Nandini Rane </td>
+        <td> Physiotherapist </td>
+        <td> Rane Physio Clinic </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>128. Dr. Anand Salunkhe </td>
+        <td> Cardiologist </td>
+        <td> Salunkhe Heart Care </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>129. Dr. Charulata Jadhav </td>
+        <td> Pediatrician </td>
+        <td> Jadhav Child Health </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>130. Dr. Vikas Gawande </td>
+        <td> General Physician </td>
+        <td> Gawande Family Clinic </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>131. Dr. Kiran Bhosale </td>
+        <td> Dermatologist </td>
+        <td> Bhosale Skin Institute </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>132. Dr. Shailesh Joshi </td>
+        <td> Nephrologist </td>
+        <td> Joshi Kidney Hospital </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>133. Dr. Nisha Kulkarni </td>
+        <td> Gynaecologist </td>
+        <td> Kulkarni Women’s Health </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>134. Dr. Arjun Patil </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Patil Ortho Clinic </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>135. Dr. Snehal Rane </td>
+        <td> Oncologist </td>
+        <td> Rane Cancer Institute </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>136. Dr. Mukesh Deshmukh </td>
+        <td> General Surgeon </td>
+        <td> Deshmukh Surgical Clinic </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>137. Dr. Anjali Bansal </td>
+        <td> Pediatrician </td>
+        <td> Bansal Children’s Hospital </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>138. Dr. Praveen Jadhav </td>
+        <td> Gastroenterologist </td>
+        <td> Jadhav Digestive Care </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>139. Dr. Neeta Kadam </td>
+        <td> Endocrinologist </td>
+        <td> Kadam Hormone Center </td>
+        <td> Sadar</td>
+    </tr>
+    <tr>
+        <td>140. Dr. Ravi Gawande </td>
+        <td> ENT Specialist </td>
+        <td> Gawande Ear Nose &amp; Throat </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>141. Dr. Ankit Joshi </td>
+        <td> Cardiologist </td>
+        <td> Joshi Heart Clinic </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>142. Dr. Smita Patil </td>
+        <td> Gynaecologist </td>
+        <td> Patil Women&#39;s Clinic </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>143. Dr. Mayank Rane </td>
+        <td> Orthopedic Surgeon </td>
+        <td> Rane Ortho Institute </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>144. Dr. Sneha Kulkarni </td>
+        <td> Dermatologist </td>
+        <td> Kulkarni Skin Solutions </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>145. Dr. Karthik Deshmukh </td>
+        <td> General Practitioner </td>
+        <td> Deshmukh Family Health </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>146. Dr. Tanvi Salunkhe </td>
+        <td> Pediatrician </td>
+        <td> Salunkhe Children&#39;s Clinic </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>147. Dr. Pooja Joshi </td>
+        <td> Nephrologist </td>
+        <td> Joshi Kidney Center </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>148. Dr. Rohan Bhosale </td>
+        <td> Oncologist </td>
+        <td> Bhosale Cancer Hospital </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>149. Dr. Arvind Kadam </td>
+        <td> General Surgeon </td>
+        <td> Kadam Surgical Center </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>150. Dr. Vani Jadhav </td>
+        <td> ENT Specialist </td>
+        <td> Jadhav ENT Clinic </td>
+        <td> Pawan Nagar</td>
+    </tr>
+
+    <tr>
+        <td>151. Dr. Neelam Patil </td>
+        <td> Pediatrician </td>
+        <td> Patil Children&#39;s Hospital </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>152. Dr. Suraj Bansal </td>
+        <td> Cardiologist </td>
+        <td> Bansal Heart Institute </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>153. Dr. Asha Deshmukh </td>
+        <td> Gynaecologist </td>
+        <td> Deshmukh Women’s Care </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>154. Dr. Arvind Joshi </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Joshi Ortho Hospital </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>155. Dr. Snehal Kothari </td>
+        <td> Dermatologist </td>
+        <td> Kothari Skin Care </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>156. Dr. Ram Kadam </td>
+        <td> General Surgeon </td>
+        <td> Kadam Surgical Clinic </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>157. Dr. Kavita Rane </td>
+        <td> Neurologist </td>
+        <td> Rane Neuro Hospital </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>158. Dr. Ritesh Jadhav </td>
+        <td> Oncologist </td>
+        <td> Jadhav Cancer Center </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>159. Dr. Sheetal Mane </td>
+        <td> Endocrinologist </td>
+        <td> Mane Hormone Clinic </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>160. Dr. Nikhil Bhosale </td>
+        <td> Gastroenterologist </td>
+        <td> Bhosale Digestive Health </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>161. Dr. Prachi Patil </td>
+        <td> General Practitioner </td>
+        <td> Patil Family Health </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>162. Dr. Suresh Gawande </td>
+        <td> ENT Specialist </td>
+        <td> Gawande ENT Clinic </td>
+        <td> Irwin Chowk</td>
+    </tr>
+    <tr>
+        <td>163. Dr. Akash Joshi </td>
+        <td> Physiotherapist </td>
+        <td> Joshi Physio Center </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>164. Dr. Charulata Kulkarni </td>
+        <td> Pediatrician </td>
+        <td> Kulkarni Kids Hospital </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>165. Dr. Milind Deshmukh </td>
+        <td> Cardiologist </td>
+        <td> Deshmukh Heart Care </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>166. Dr. Gayatri Rane </td>
+        <td> Gynaecologist </td>
+        <td> Rane Women&#39;s Clinic </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>167. Dr. Ravi Kadam </td>
+        <td> Orthopedic Surgeon </td>
+        <td> Kadam Ortho Care </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>168. Dr. Tara Jadhav </td>
+        <td> Dermatologist </td>
+        <td> Jadhav Skin Institute </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>169. Dr. Prashant Salunkhe </td>
+        <td> General Surgeon </td>
+        <td> Salunkhe Surgical Center </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>170. Dr. Swati Joshi </td>
+        <td> Nephrologist </td>
+        <td> Joshi Kidney Clinic </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>171. Dr. Anand Bansal </td>
+        <td> Oncologist </td>
+        <td> Bansal Cancer Hospital </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>172. Dr. Neha Patil </td>
+        <td> Pediatrician </td>
+        <td> Patil Children&#39;s Clinic </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>173. Dr. Kunal Mane </td>
+        <td> Gastroenterologist </td>
+        <td> Mane Digestive Health </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>174. Dr. Piyush Gawande </td>
+        <td> Endocrinologist </td>
+        <td> Gawande Hormone Center </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>175. Dr. Manisha Bhosale </td>
+        <td> General Practitioner </td>
+        <td> Bhosale Family Health </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>176. Dr. Vishal Joshi </td>
+        <td> ENT Specialist </td>
+        <td> Joshi Ear Nose &amp; Throat </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>177. Dr. Renu Deshmukh </td>
+        <td> Physiotherapist </td>
+        <td> Deshmukh Rehab Center </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>178. Dr. Aditya Jadhav </td>
+        <td> Pediatrician </td>
+        <td> Jadhav Kids Health </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>179. Dr. Shweta Rane </td>
+        <td> Cardiologist </td>
+        <td> Rane Heart Clinic </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>180. Dr. Aniket Kadam </td>
+        <td> Gynaecologist </td>
+        <td> Kadam Women&#39;s Hospital </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>181. Dr. Meera Kothari </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Kothari Ortho Care </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>182. Dr. Neha Salunkhe </td>
+        <td> Dermatologist </td>
+        <td> Salunkhe Skin Center </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>183. Dr. Abhay Patil </td>
+        <td> General Surgeon </td>
+        <td> Patil Surgical Hospital </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>184. Dr. Vidya Bansal </td>
+        <td> Neurologist </td>
+        <td> Bansal Neuro Institute </td>
+        <td> Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>185. Dr. Rohan Mane </td>
+        <td> Oncologist </td>
+        <td> Mane Cancer Care </td>
+        <td> Ambika Nagar</td>
+    </tr>
+    <tr>
+        <td>186. Dr. Sunil Joshi </td>
+        <td> Endocrinologist </td>
+        <td> Joshi Hormone Institute </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>187. Dr. Chaitanya Jadhav </td>
+        <td> Gastroenterologist </td>
+        <td> Jadhav Digestive Care </td>
+        <td> Nandanvan</td>
+    </tr>
+    <tr>
+        <td>188. Dr. Ishita Gawande </td>
+        <td> General Practitioner </td>
+        <td> Gawande Family Clinic </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>189. Dr. Mohit Bhosale </td>
+        <td> ENT Specialist </td>
+        <td> Bhosale ENT Hospital </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>190. Dr. Poonam Deshmukh </td>
+        <td> Physiotherapist </td>
+        <td> Deshmukh Physio Clinic </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>191. Dr. Ritesh Kadam </td>
+        <td> Pediatrician </td>
+        <td> Kadam Children&#39;s Hospital </td>
+        <td> Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>192. Dr. Sheetal Patil </td>
+        <td> Cardiologist </td>
+        <td> Patil Heart Center </td>
+        <td> Rajkamal</td>
+    </tr>
+    <tr>
+        <td>193. Dr. Nisha Rane </td>
+        <td> Gynaecologist </td>
+        <td> Rane Women’s Clinic </td>
+        <td> Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>194. Dr. Sanjay Jadhav </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Jadhav Ortho Institute </td>
+        <td> Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>195. Dr. Priya Joshi </td>
+        <td> Dermatologist </td>
+        <td> Joshi Skin Clinic </td>
+        <td> Aashirwad Nagar</td>
+    </tr>
+    <tr>
+        <td>196. Dr. Vaibhav Salunkhe </td>
+        <td> General Surgeon </td>
+        <td> Salunkhe Surgical Center </td>
+        <td> Nawathe</td>
+    </tr>
+    <tr>
+        <td>197. Dr. Kirti Gawande </td>
+        <td> Neurologist </td>
+        <td> Gawande Neuro Hospital </td>
+        <td> Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>198. Dr. Aakash Bansal </td>
+        <td> Oncologist </td>
+        <td> Bansal Cancer Institute </td>
+        <td> Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>199. Dr. Shruti Deshmukh </td>
+        <td> Pediatrician </td>
+        <td> Deshmukh Kids Clinic </td>
+        <td> Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>200. Dr. Mohan Patil </td>
+        <td> Gastroenterologist </td>
+        <td> Patil Digestive Health </td>
+        <td> Shivaji Chowk</td>
+    </tr>
+   
+    
+    <tr>
+        <td>201. Dr. Radhika Puri </td>
+        <td> General Practitioner </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>202. Dr. Abhishek Shetty </td>
+        <td> Orthopaedic Surgeon </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>203. Dr. Meenal Pawar </td>
+        <td> Cardiologist </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>204. Dr. Karan Naik </td>
+        <td> Gynaecologist </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>205. Dr. Shyam Bhat </td>
+        <td> Pediatrician </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>206. Dr. Priyanka More </td>
+        <td> Dermatologist </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>207. Dr. Vinay Desai </td>
+        <td> Neurologist </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>208. Dr. Sandeep Gupta </td>
+        <td> General Surgeon </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>209. Dr. Neeraj Kulkarni </td>
+        <td> Endocrinologist </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>210. Dr. Kavya Sharma </td>
+        <td> Oncologist </td>
+        <td> Sant Acut Maharaj Hospital </td>
+        <td> Malkheda Road</td>
+    </tr>
+    <tr>
+        <td>Dr. Amit Sharma</td>
+        <td>Pediatrician</td>
+        <td>Sharma Children&#39;s Hospital</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neha Verma</td>
+        <td>Cardiologist</td>
+        <td>Verma Heart Center</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Vikram Joshi</td>
+        <td>Gynaecologist</td>
+        <td>Joshi Women&#39;s Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sanjay Rane</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Rane Ortho Institute</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Riya Deshmukh</td>
+        <td>Dermatologist</td>
+        <td>Deshmukh Skin Care</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Karan Bhosale</td>
+        <td>General Surgeon</td>
+        <td>Bhosale Surgical Clinic</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neeraj Kulkarni</td>
+        <td>Neurologist</td>
+        <td>Kulkarni Neuro Center</td>
+        <td>Rajkamal</td>
+    </tr>
+    <tr>
+        <td>Dr. Suman Kadam</td>
+        <td>Oncologist</td>
+        <td>Kadam Cancer Hospital</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ramesh Gawande</td>
+        <td>Endocrinologist</td>
+        <td>Gawande Hormone Clinic</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Priya Patil</td>
+        <td>Gastroenterologist</td>
+        <td>Patil Digestive Health</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aashish Thakur</td>
+        <td>General Practitioner</td>
+        <td>Thakur Family Health</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Anjali Joshi</td>
+        <td>ENT Specialist</td>
+        <td>Joshi Ear Nose &amp; Throat</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tarun Mane</td>
+        <td>Physiotherapist</td>
+        <td>Mane Rehab Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Kavita Jadhav</td>
+        <td>Pediatrician</td>
+        <td>Jadhav Kids Care</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Manish Bansal</td>
+        <td>Cardiologist</td>
+        <td>Bansal Heart Institute</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Snehal Patil</td>
+        <td>Gynaecologist</td>
+        <td>Patil Women&#39;s Care</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Raghav Rane</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Rane Bone &amp; Joint Center</td>
+        <td>Rajkamal</td>
+    </tr>
+    <tr>
+        <td>Dr. Priyanka Bhosale</td>
+        <td>Dermatologist</td>
+        <td>Bhosale Skin Institute</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Siddharth Joshi</td>
+        <td>General Surgeon</td>
+        <td>Joshi Surgical Center</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nisha Kulkarni</td>
+        <td>Neurologist</td>
+        <td>Kulkarni Brain Institute</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rohan Kadam</td>
+        <td>Oncologist</td>
+        <td>Kadam Cancer Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Simran Gawande</td>
+        <td>Endocrinologist</td>
+        <td>Gawande Endocrine Care</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Aditi Patil</td>
+        <td>Gastroenterologist</td>
+        <td>Patil Gastro Center</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Deepak Thakur</td>
+        <td>General Practitioner</td>
+        <td>Thakur Family Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Suresh Deshmukh</td>
+        <td>ENT Specialist</td>
+        <td>Deshmukh ENT Clinic</td>
+        <td>Rajkamal</td>
+    </tr>
+    <tr>
+        <td>Dr. Komal Joshi</td>
+        <td>Physiotherapist</td>
+        <td>Joshi Physiotherapy Center</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Prashant Bansal</td>
+        <td>Pediatrician</td>
+        <td>Bansal Kids Hospital</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rekha Mane</td>
+        <td>Cardiologist</td>
+        <td>Mane Heart Institute</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ashish Rane</td>
+        <td>Gynaecologist</td>
+        <td>Rane Women’s Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sandeep Bhosale</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Bhosale Ortho Center</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanvi Kadam</td>
+        <td>Dermatologist</td>
+        <td>Kadam Skin Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aman Joshi</td>
+        <td>General Surgeon</td>
+        <td>Joshi Surgical Institute</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Neelam Kulkarni</td>
+        <td>Neurologist</td>
+        <td>Kulkarni Brain Care</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Abhay Gawande</td>
+        <td>Oncologist</td>
+        <td>Gawande Cancer Center</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Priti Patil</td>
+        <td>Endocrinologist</td>
+        <td>Patil Hormone Clinic</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ranjit Thakur</td>
+        <td>Gastroenterologist</td>
+        <td>Thakur Digestive Health</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rupal Jadhav</td>
+        <td>General Practitioner</td>
+        <td>Jadhav Family Health</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Vaibhav Bansal</td>
+        <td>ENT Specialist</td>
+        <td>Bansal Ear Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shruti Rane</td>
+        <td>Physiotherapist</td>
+        <td>Rane Rehab Center</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nikhil Joshi</td>
+        <td>Pediatrician</td>
+        <td>Joshi Kids Institute</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Ravi Patil</td>
+        <td>Cardiologist</td>
+        <td>Patil Heart Care</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Mohit Gawande</td>
+        <td>Gynaecologist</td>
+        <td>Gawande Women’s Health</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aditi Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Ortho Hospital</td>
+        <td>Rajkamal</td>
+    </tr>
+    <tr>
+        <td>Dr. Sheetal Kadam</td>
+        <td>Dermatologist</td>
+        <td>Kadam Skin Solutions</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pratik Deshmukh</td>
+        <td>General Surgeon</td>
+        <td>Deshmukh Surgical Center</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Riya Jadhav</td>
+        <td>Neurologist</td>
+        <td>Jadhav Neuro Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sameer Bhosale</td>
+        <td>Oncologist</td>
+        <td>Bhosale Cancer Care</td>
+        <td>Anand Nagar</td>
+    </tr>
+   
+        <tr>
+            <td>Dr. Jayprakash Banker</td>
+            <td>Orthologist</td>
+            <td>Dr. Banker Orthopaedic Hospital</td>
+            <td>Shegaon naka, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr. Rajesh Sharma</td>
+            <td>Paediatrician</td>
+            <td>Sharma Maternity &amp; Children Hospital</td>
+            <td>Nawathe Plot, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr. Baburao Idlye</td>
+            <td>Physician</td>
+            <td></td>
+            <td>Rajkamal, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr. Harish Bhante</td>
+            <td>Physician</td>
+            <td></td>
+            <td>Rajkamal Square, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr. Mustafa Sabir</td>
+            <td>Physician</td>
+            <td>Burhani Hospital</td>
+            <td>Amba Peth, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr. Saroj Barade</td>
+            <td>Gynaecologist</td>
+            <td>Dr. Barade Hospital</td>
+            <td>Irwin Chowk</td>
+        </tr>
+        <tr>
+            <td>Dr. Rajendra Nistane</td>
+            <td>Paediatrician</td>
+            <td>Chiranjivi Hospital</td>
+            <td>Irwin Chowk</td>
+        </tr>
+        <tr>
+            <td>Dr. Ameet Bhasme</td>
+            <td>Homeopath</td>
+            <td>Ashant Hospital</td>
+            <td>Pawan Nagar, Amravati</td>
+        </tr>
+        <tr>
+            <td>Dr. Rupali Bhasme</td>
+            <td>Gynaecologist</td>
+            <td>Ashant Hospital</td>
+            <td>Pawan Nagar, Amravati</td>
+        </tr>
+        <tr>
+            <td>Dr. Sikandar Advani</td>
+            <td>Neurosurgeon</td>
+            <td>Radiant Super Specialty Hospital</td>
+            <td>Rukhmini Nagar, Amravati</td>
+        </tr>
+        <tr>
+            <td>Dr. Anand B. Kakani</td>
+            <td>Neurosurgeon</td>
+            <td>Radiant Super Specialty Hospital</td>
+            <td>Rukhmini Nagar, Amravati</td>
+        </tr>
+        <tr>
+            <td>Dr. Seema Advani</td>
+            <td>Pathologist</td>
+            <td>Radiant</td>
+            <td>Rukhmini Nagar, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Jayarakash Bankar</td>
+            <td>Orthologist</td>
+            <td>Dr.Bankar Orthopadic</td>
+            <td>Shegaon naka, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Rajesh Sharma</td>
+            <td>Paediatrician</td>
+            <td>Sharma Maternity &amp; Children Hospital</td>
+            <td>Nawathe Plot, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.baban tatye</td>
+            <td>Physician</td>
+            <td>Paediatrician</td>
+            <td>Rajkamal,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Harish Bhante</td>
+            <td>Physician</td>
+            <td></td>
+            <td>Rajkamal,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Mustaffa Sabir</td>
+            <td>Physician</td>
+            <td>Burhani Hospital</td>
+            <td>Ambapeth,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Saraj Barbde</td>
+            <td>Gynaecologist</td>
+            <td>Dr.Barbade hospital</td>
+            <td>irwin chowk,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Rajesh Nistane</td>
+            <td>Paediatrician</td>
+            <td>chiranjeev hospital</td>
+            <td>irwin chowk,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Ameet Bhasme</td>
+            <td>Homeopath</td>
+            <td></td>
+            <td>pawan nagar,amravati</td>
+        </tr>
+        <tr>
+            <td>Dr.Rupali Bhasme</td>
+            <td>Gynaecologist</td>
+            <td>Ashant hospital</td>
+            <td>pawan nagar, Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Sikandar Adwani</td>
+            <td>Neurosurgeon</td>
+            <td>Radiant super speciality hospital</td>
+            <td>vivekanand colony,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Anand Kakani</td>
+            <td>Neurosurgeon</td>
+            <td>Radiant super speciality hospital</td>
+            <td>Rukhmani nagar ,amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Seema Adwani</td>
+            <td>Pathologist</td>
+            <td>Radiant</td>
+            <td>rukhmani nagar ,amt</td>
+        </tr>
+        <tr>
+            <td>Dr Madhavi Agrawal</td>
+            <td>pediatricians</td>
+            <td>Radiant hospital</td>
+            <td>Rukhmani nagar,Amt</td>
+        </tr>
+        <tr>
+            <td>Dr.Ashish saboo</td>
+            <td>psychiatrist</td>
+            <td>belokar hospital</td>
+            <td>rukhmini nagar,amt</td>
+        </tr>
+        <tr>
+            <td>Dr. anupam rathod</td>
+            <td>psychiatrist</td>
+            <td>rathod center unang hospital</td>
+            <td>jalaram nagar old by pass amt</td>
+        </tr>
+        <tr>
+            <td>Dr. arun harvani</td>
+            <td></td>
+            <td></td>
+            <td>rajapeth amt</td>
+        </tr>
+        <tr>
+            <td>Dr. prasad amle </td>
+            <td>ayurvedic </td>
+            <td>panchkarma kendr</td>
+            <td>rukhmini nagar amt</td>
+        </tr>
+        <tr>
+            <td>Dr. aslaaf shaikh </td>
+            <td>obestrician</td>
+            <td>cronic disease and hijama centre</td>
+            <td>transport nagar</td>
+        </tr>
+        <tr>
+            <td>Dr. bipin sagane </td>
+            <td>obestrician</td>
+            <td>brishti sagane hospital</td>
+            <td>rukhmininagar amt</td>
+        </tr>
+        <tr>
+            <td>Dr. himanshu deshamukh</td>
+            <td>obestrician</td>
+            <td>deshmukh I hospital</td>
+            <td>amaravati camp</td>
+        </tr>
+        <tr>
+            <td>Dr. pravin vayavhare</td>
+            <td>opthamologist</td>
+            <td>vayavhare netralay</td>
+            <td>gadge nagar amt</td>
+        </tr>
+        <tr>
+            <td>Dr. vishal bahekar</td>
+            <td>urologist</td>
+            <td>VIMSS  Hospital</td>
+            <td>moti nagar amt</td>
+        </tr>
+        <tr>
+            <td>Dr. pratik chirde</td>
+            <td>urologist</td>
+            <td>radient hospital</td>
+            <td>rukhmini nagar amt</td>
+        </tr>
+        <tr>
+            <td>Dr. supriya chaudhari</td>
+            <td>Gynaecologist</td>
+            <td>Chaudhari hospital</td>
+            <td>rajapeth amt</td>
+        </tr>
+        <tr>
+            <td>Dr. rashmi nagalkar</td>
+            <td>Gynaecologist</td>
+            <td>Dr. nagankar nursing home</td>
+            <td>rajapeth amt</td>
+        </tr>
+        <tr>
+            <td>Dr. shrikant deshmukh</td>
+            <td>general physician</td>
+            <td>manas clinic and baba d-adiction centre</td>
+            <td>rukhmininagar amt</td>
+        </tr>
+        <tr>
+            <td>Dr. bhavana sontakke</td>
+            <td>general physician</td>
+            <td>epex hospital and nursing home</td>
+            <td>amaravati camp</td>
+        </tr>
+    
+    <tr>
+        <td>Dr. Anisha Thakur</td>
+        <td>Endocrinologist</td>
+        <td>Thakur Endocrine Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pooja Rane</td>
+        <td>Gastroenterologist</td>
+        <td>Rane Digestive Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Karan Patil</td>
+        <td>General Practitioner</td>
+        <td>Patil Family Clinic</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Vikas Joshi</td>
+        <td>ENT Specialist</td>
+        <td>Joshi Ear Nose &amp; Throat Center</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neha Gawande</td>
+        <td>Physiotherapist</td>
+        <td>Gawande Physio Institute</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Vikram Bansal</td>
+        <td>Pediatrician</td>
+        <td>Bansal Children&#39;s Care</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanushree Mane</td>
+        <td>Cardiologist</td>
+        <td>Mane Heart Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sneha Joshi</td>
+        <td>Gynaecologist</td>
+        <td>Joshi Women’s Hospital</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ajay Rane</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Rane Bone Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shalini Kulkarni</td>
+        <td>Dermatologist</td>
+        <td>Kulkarni Skin Care</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Kunal Kadam</td>
+        <td>General Surgeon</td>
+        <td>Kadam Surgical Institute</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Komal Bhosale</td>
+        <td>Neurologist</td>
+        <td>Bhosale Brain Health</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Priyesh Thakur</td>
+        <td>Oncologist</td>
+        <td>Thakur Cancer Institute</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Amisha Deshmukh</td>
+        <td>Endocrinologist</td>
+        <td>Deshmukh Hormone Center</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rohan Joshi</td>
+        <td>Gastroenterologist</td>
+        <td>Joshi Digestive Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nisha Gawande</td>
+        <td>General Practitioner</td>
+        <td>Gawande Family Health</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Anish Rane</td>
+        <td>ENT Specialist</td>
+        <td>Rane Ear Nose &amp; Throat</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanmay Patil</td>
+        <td>Physiotherapist</td>
+        <td>Patil Physio Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Riddhi Jadhav</td>
+        <td>Pediatrician</td>
+        <td>Jadhav Kids Health</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aditya Bansal</td>
+        <td>Cardiologist</td>
+        <td>Bansal Heart Institute</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kalyani Joshi</td>
+        <td>Gynaecologist</td>
+        <td>Joshi Women’s Clinic</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Varun Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Ortho Center</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pratik Gawande</td>
+        <td>Dermatologist</td>
+        <td>Gawande Skin Institute</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nitin Kadam</td>
+        <td>General Surgeon</td>
+        <td>Kadam Surgical Center</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ria Patil</td>
+        <td>Neurologist</td>
+        <td>Patil Brain Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Suraj Bhosale</td>
+        <td>Oncologist</td>
+        <td>Bhosale Cancer Care</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Devika Thakur</td>
+        <td>Endocrinologist</td>
+        <td>Thakur Hormone Clinic</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Mansi Rane</td>
+        <td>Gastroenterologist</td>
+        <td>Rane Digestive Health</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nandita Joshi</td>
+        <td>General Practitioner</td>
+        <td>Joshi Family Clinic</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Amol Gawande</td>
+        <td>ENT Specialist</td>
+        <td>Gawande Ear Clinic</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Keshav Jadhav</td>
+        <td>Physiotherapist</td>
+        <td>Jadhav Physio Center</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pradeep Bansal</td>
+        <td>Pediatrician</td>
+        <td>Bansal Kids Hospital</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sandeep Mane</td>
+        <td>Cardiologist</td>
+        <td>Mane Heart Center</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sheetal Patil</td>
+        <td>Gynaecologist</td>
+        <td>Patil Women&#39;s Health</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Amar Rane</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Rane Bone Institute</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Dhruv Kulkarni</td>
+        <td>Dermatologist</td>
+        <td>Kulkarni Skin Solutions</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Archana Bhosale</td>
+        <td>General Surgeon</td>
+        <td>Bhosale Surgical Hospital</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ishaan Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Neuro Center</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sonali Joshi</td>
+        <td>Oncologist</td>
+        <td>Joshi Cancer Institute</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ritesh Kadam</td>
+        <td>Endocrinologist</td>
+        <td>Kadam Hormone Center</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Maya Thakur</td>
+        <td>Gastroenterologist</td>
+        <td>Thakur Digestive Care</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Hemant Rane</td>
+        <td>General Practitioner</td>
+        <td>Rane Family Health</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Ruchi Patil</td>
+        <td>ENT Specialist</td>
+        <td>Patil Ear Nose &amp; Throat</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Abhishek Bansal</td>
+        <td>Physiotherapist</td>
+        <td>Bansal Rehab Center</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanuj Jadhav</td>
+        <td>Pediatrician</td>
+        <td>Jadhav Kids Care</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Raghav Gawande</td>
+        <td>Cardiologist</td>
+        <td>Gawande Heart Clinic</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sudha Joshi</td>
+        <td>Gynaecologist</td>
+        <td>Joshi Women&#39;s Hospital</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ashutosh Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Bone Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Megha Deshmukh</td>
+        <td>Dermatologist</td>
+        <td>Deshmukh Skin Center</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ankit Bhosale</td>
+        <td>General Surgeon</td>
+        <td>Bhosale Surgical Institute</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Pratik Rane</td>
+        <td>Neurologist</td>
+        <td>Rane Neuro Hospital</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shubham Kadam</td>
+        <td>Oncologist</td>
+        <td>Kadam Cancer Center</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aastha Patil</td>
+        <td>Endocrinologist</td>
+        <td>Patil Hormone Institute</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ritika Gawande</td>
+        <td>Gastroenterologist</td>
+        <td>Gawande Digestive Health</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Anshul Joshi</td>
+        <td>General Practitioner</td>
+        <td>Joshi Family Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neel Jadhav</td>
+        <td>ENT Specialist</td>
+        <td>Jadhav Ear Care</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Farhan Bansal</td>
+        <td>Physiotherapist</td>
+        <td>Bansal Physio Center</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Garima Rane</td>
+        <td>Pediatrician</td>
+        <td>Rane Kids Hospital</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Aniket Patil</td>
+        <td>Cardiologist</td>
+        <td>Patil Heart Institute</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pranav Deshmukh</td>
+        <td>Gynaecologist</td>
+        <td>Deshmukh Women&#39;s Clinic</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Saurabh Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Ortho Institute</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Amruta Bhosale</td>
+        <td>Dermatologist</td>
+        <td>Bhosale Skin Health</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rishi Jadhav</td>
+        <td>General Surgeon</td>
+        <td>Jadhav Surgical Center</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kamal Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Brain Institute</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aditi Rane</td>
+        <td>Oncologist</td>
+        <td>Rane Cancer Care</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tarun Joshi</td>
+        <td>Endocrinologist</td>
+        <td>Joshi Hormone Clinic</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Lakshmi Patil</td>
+        <td>Gastroenterologist</td>
+        <td>Patil Digestive Institute</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nitin Bansal</td>
+        <td>General Practitioner</td>
+        <td>Bansal Family Health</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kirti Gawande</td>
+        <td>ENT Specialist</td>
+        <td>Gawande Ear Nose &amp; Throat Center</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Harsh Jadhav</td>
+        <td>Physiotherapist</td>
+        <td>Jadhav Rehab Clinic</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Archit Joshi</td>
+        <td>Pediatrician</td>
+        <td>Joshi Children&#39;s Health</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sneha Mane</td>
+        <td>Cardiologist</td>
+        <td>Mane Heart Center</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ruchika Rane</td>
+        <td>Gynaecologist</td>
+        <td>Rane Women’s Hospital</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kunal Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Ortho Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Sunita Bhosale</td>
+        <td>Dermatologist</td>
+        <td>Bhosale Skin Institute</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Abhay Kadam</td>
+        <td>General Surgeon</td>
+        <td>Kadam Surgical Institute</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pratik Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Brain Clinic</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Riya Patil</td>
+        <td>Oncologist</td>
+        <td>Patil Cancer Institute</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Samir Joshi</td>
+        <td>Endocrinologist</td>
+        <td>Joshi Hormone Center</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Preeti Rane</td>
+        <td>Gastroenterologist</td>
+        <td>Rane Digestive Health</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Harsh Bansal</td>
+        <td>General Practitioner</td>
+        <td>Bansal Family Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ria Jadhav</td>
+        <td>ENT Specialist</td>
+        <td>Jadhav Ear Clinic</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Ritesh Mane</td>
+        <td>Physiotherapist</td>
+        <td>Mane Rehab Center</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Isha Joshi</td>
+        <td>Pediatrician</td>
+        <td>Joshi Kids Hospital</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rajendra Gawande</td>
+        <td>Cardiologist</td>
+        <td>Gawande Heart Institute</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanya Patil</td>
+        <td>Gynaecologist</td>
+        <td>Patil Women’s Clinic</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shreyas Rane</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Rane Bone Institute</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neelam Bhosale</td>
+        <td>Dermatologist</td>
+        <td>Bhosale Skin Center</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Vivek Jadhav</td>
+        <td>General Surgeon</td>
+        <td>Jadhav Surgical Hospital</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nikhil Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Neuro Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Aishwarya Joshi</td>
+        <td>Oncologist</td>
+        <td>Joshi Cancer Care</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sandeep Kadam</td>
+        <td>Endocrinologist</td>
+        <td>Kadam Hormone Clinic</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Dev Rane</td>
+        <td>Gastroenterologist</td>
+        <td>Rane Digestive Health</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kavita Bansal</td>
+        <td>General Practitioner</td>
+        <td>Bansal Family Health</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Nikita Joshi</td>
+        <td>ENT Specialist</td>
+        <td>Joshi Ear Nose &amp; Throat Center</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Anaya Gawande</td>
+        <td>Physiotherapist</td>
+        <td>Gawande Physio Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tarun Patil</td>
+        <td>Pediatrician</td>
+        <td>Patil Kids Health</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Amol Mane</td>
+        <td>Cardiologist</td>
+        <td>Mane Heart Clinic</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Manju Jadhav</td>
+        <td>Gynaecologist</td>
+        <td>Jadhav Women&#39;s Clinic</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rohan Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Ortho Care</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sunil Deshmukh</td>
+        <td>Dermatologist</td>
+        <td>Deshmukh Skin Solutions</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shivam Rane</td>
+        <td>General Surgeon</td>
+        <td>Rane Surgical Institute</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Abhishek Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Neuro Clinic</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aarti Joshi</td>
+        <td>Oncologist</td>
+        <td>Joshi Cancer Institute</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Suman Bansal</td>
+        <td>Endocrinologist</td>
+        <td>Bansal Hormone Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Vikas Kadam</td>
+        <td>Gastroenterologist</td>
+        <td>Kadam Digestive Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Tara Patil</td>
+        <td>General Practitioner</td>
+        <td>Patil Family Health</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kunal Jadhav</td>
+        <td>ENT Specialist</td>
+        <td>Jadhav Ear Clinic</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sneha Gawande</td>
+        <td>Physiotherapist</td>
+        <td>Gawande Physio Institute</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shubham Joshi</td>
+        <td>Pediatrician</td>
+        <td>Joshi Kids Health</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aditya Rane</td>
+        <td>Cardiologist</td>
+        <td>Rane Heart Care</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neha Deshmukh</td>
+        <td>Gynaecologist</td>
+        <td>Deshmukh Women&#39;s Health</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Abhay Kulkarni</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Kulkarni Ortho Institute</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanisha Bhosale</td>
+        <td>Dermatologist</td>
+        <td>Bhosale Skin Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Ritesh Jadhav</td>
+        <td>General Surgeon</td>
+        <td>Jadhav Surgical Center</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Aakanksha Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Brain Clinic</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sameer Patil</td>
+        <td>Oncologist</td>
+        <td>Patil Cancer Care</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Priya Joshi</td>
+        <td>Endocrinologist</td>
+        <td>Joshi Hormone Clinic</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rohan Mane</td>
+        <td>Gastroenterologist</td>
+        <td>Mane Digestive Health</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Manisha Bansal</td>
+        <td>General Practitioner</td>
+        <td>Bansal Family Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tanya Jadhav</td>
+        <td>ENT Specialist</td>
+        <td>Jadhav Ear Care</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neel Gawande</td>
+        <td>Physiotherapist</td>
+        <td>Gawande Physio Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Sahil Rane</td>
+        <td>Pediatrician</td>
+        <td>Rane Kids Hospital</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ravi Kulkarni</td>
+        <td>Cardiologist</td>
+        <td>Kulkarni Heart Center</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Snehal Patil</td>
+        <td>Gynaecologist</td>
+        <td>Patil Women&#39;s Clinic</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Pavan Bhosale</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Bhosale Ortho Institute</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Radhika Joshi</td>
+        <td>Dermatologist</td>
+        <td>Joshi Skin Solutions</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Avinash Jadhav</td>
+        <td>General Surgeon</td>
+        <td>Jadhav Surgical Institute</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ankur Gawande</td>
+        <td>Neurologist</td>
+        <td>Gawande Brain Institute</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Riya Rane</td>
+        <td>Oncologist</td>
+        <td>Rane Cancer Center</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Sameer Patil</td>
+        <td>Endocrinologist</td>
+        <td>Patil Hormone Clinic</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neeraj Bansal</td>
+        <td>Gastroenterologist</td>
+        <td>Bansal Digestive Health</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Tushar Joshi</td>
+        <td>General Practitioner</td>
+        <td>Joshi Family Health</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sanika Jadhav</td>
+        <td>ENT Specialist</td>
+        <td>Jadhav Ear Clinic</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Rahul Gawande</td>
+        <td>Physiotherapist</td>
+        <td>Gawande Physio Center</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Khushbu Rane</td>
+        <td>Pediatrician</td>
+        <td>Rane Kids Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Shreyas Kulkarni</td>
+        <td>Cardiologist</td>
+        <td>Kulkarni Heart Care</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Neeta Patil</td>
+        <td>Gynaecologist</td>
+        <td>Patil Women&#39;s Health</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Mitesh Bhosale</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Bhosale Ortho Clinic</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Ruchika Jadhav</td>
+        <td>Dermatologist</td>
+        <td>Jadhav Skin Institute</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Dinesh Gawande</td>
+        <td>General Surgeon</td>
+        <td>Gawande Surgical Center</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Priyank Joshi</td>
+        <td>Neurologist</td>
+        <td>Joshi Neuro Hospital</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Sanchit Rane</td>
+        <td>Oncologist</td>
+        <td>Rane Cancer Institute</td>
+        <td>Gokul Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Dhruv Kadam</td>
+        <td>Endocrinologist</td>
+        <td>Kadam Hormone Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Mohan Patil</td>
+        <td>Gastroenterologist</td>
+        <td>Patil Digestive Center</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kiran Bansal</td>
+        <td>General Practitioner</td>
+        <td>Bansal Family Health</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Parul Jadhav</td>
+        <td>ENT Specialist</td>
+        <td>Jadhav Ear Clinic</td>
+        <td>Rukhmini Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Anirudh Gawande</td>
+        <td>Physiotherapist</td>
+        <td>Gawande Physio Institute</td>
+        <td>Balaji Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Avantika Rane</td>
+        <td>Pediatrician</td>
+        <td>Rane Kids Hospital</td>
+        <td>Ram Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Raghav Joshi</td>
+        <td>Cardiologist</td>
+        <td>Joshi Heart Center</td>
+        <td>Pawan Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Kajal Kulkarni</td>
+        <td>Gynaecologist</td>
+        <td>Kulkarni Women&#39;s Clinic</td>
+        <td>Anand Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Mehul Bhosale</td>
+        <td>Orthopaedic Surgeon</td>
+        <td>Bhosale Bone Clinic</td>
+        <td>Dhanwantri Nagar</td>
+    </tr>
+    <tr>
+        <td>Dr. Preeti Jadhav</td>
+        <td>Dermatologist</td>
+        <td>Jadhav Skin Solutions</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    <tr>
+        <td>Dr. Preeti Jadhav</td>
+        <td>Dermatologist</td>
+        <td>Jadhav Skin Solutions</td>
+        <td>Shivaji Chowk</td>
+    </tr>
+    </table>
+
+    <script>
+        function filterTable() {
+            const nameFilter = document.getElementById('nameSearch').value.toLowerCase();
+            const specialtyFilter = document.getElementById('specialtySearch').value.toLowerCase();
+            const hospitalFilter = document.getElementById('hospitalSearch').value.toLowerCase();
+            const locationFilter = document.getElementById('locationSearch').value.toLowerCase();
+            const table = document.getElementById('doctorTable');
+            const tr = table.getElementsByTagName('tr');
+
+            for (let i = 1; i < tr.length; i++) { // Start from 1 to skip the header row
+                const td = tr[i].getElementsByTagName('td');
+                const nameMatch = td[0].textContent.toLowerCase().includes(nameFilter);
+                const specialtyMatch = td[1].textContent.toLowerCase().includes(specialtyFilter);
+                const hospitalMatch = td[2].textContent.toLowerCase().includes(hospitalFilter);
+                const locationMatch = td[3].textContent.toLowerCase().includes(locationFilter);
+
+                tr[i].style.display = (nameMatch && specialtyMatch && hospitalMatch && locationMatch) ? "" : "none"; // Show or hide the row
+            }
+        }
+    </script>
+    <script src="scheme.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
